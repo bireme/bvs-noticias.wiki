@@ -39,14 +39,17 @@ Para adicionar o Logo e o banner é recomendado
 
 ![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
 
+* Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
+
 ![](http://wiki.bireme.org/pt/img_auth.php/3/3d/Widgetdetexto.PNG)
 
-* Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
  Exemplo  para colocar no widget de texto: 
 
   ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
 
   ` <div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
+
+![widgetdetexto](http://wiki.bireme.org/pt/img_auth.php/7/72/Logo-banner.PNG)
 
 *** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
 
