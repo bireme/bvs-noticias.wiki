@@ -1,11 +1,14 @@
 # Configuracões Iniciais [Perfil administrador]
-***
-## Sub-site ou Página Principal
+Ajustes iniciais devem ser feitos antes de começar a utilização do plugin.
+
 Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
+
+***
+
 ## Habilitar o tema  BVS News
 * Na "administração da Rede", habilite o tema que vc irá usar, no caso BVS News e bvs 2012
 
-* "No site" onde serão publicadas as notícias, ative o tema em: "Aparencia --> temas -->"  Habilite "BVS news"
+* Depois no "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
 
 ## Estruturar o layout do Site
 
@@ -15,7 +18,7 @@ Menu Lateral -->  "Aparência --> Opçoes do tema --> Disposição"
 
 Você ainda pode definir as cores das colunas na opção cores
 
-**Opção não está funcionando [Chamado ocomon 3834]**
+** Opção não está funcionando [Chamado ocomon 3834]**
 
 ## Configurar o Logo e Banner
 
@@ -24,7 +27,7 @@ Para Logo e banner é recomendado
 * Depois vá para o menu lateral, selecione  "Aparencia --> widgets"
 * Adicionar um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
 
-'''Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html '''
+*** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
 
 * Ou utilizar um plugin específico
 
