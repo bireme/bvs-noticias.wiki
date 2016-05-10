@@ -36,6 +36,7 @@ Para adicionar o Logo e o banner é recomendado
  Exemplo  para colocar no widget de texto: 
 
   ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
+
   ` <div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
 
 *** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
