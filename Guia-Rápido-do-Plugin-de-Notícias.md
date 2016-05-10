@@ -5,16 +5,17 @@ Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
 ## Habilitar o tema  BVS News
 * Na "administração da Rede", habilite o tema que vc irá usar, no caso BVS News e bvs 2012
 
-* "No site" onde serão publicadas as notícias e ative o tema em: "Aparencia --> temas -->"  Habilite "BVS news"
+* "No site" onde serão publicadas as notícias, ative o tema em: "Aparencia --> temas -->"  Habilite "BVS news"
 
 ## Estruturar o layout do Site
+
 Menu Lateral -->  "Aparência --> Opçoes do tema --> Disposição"
 * Recomendação 2 colunas  - Observação: No preenchimento da largura das colunas é importante digitar % ou px
 * Habilitar as areas auxiliares
 
 Você ainda pode definir as cores das colunas na opção cores
 
-** Opção não está funcionando [Chamado ocomon 3834]**
+**Opção não está funcionando [Chamado ocomon 3834]**
 
 ## Definir o Logo e Banner
 *Para Logo e banner é recomendado 
