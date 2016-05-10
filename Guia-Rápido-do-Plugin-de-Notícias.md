@@ -6,7 +6,7 @@ Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
 ***
 
 ## Habilitar o tema  BVS News
-* Na "administração da Rede", habilite o tema que vc irá usar, no caso BVS News e bvs 2012
+* Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e bvs 2012
 
 * Depois "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
 
@@ -146,4 +146,5 @@ Veja as configurações dos widgets da coluna 2
 * Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
 * No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
 * Se quiser já publicar, clique em publicar ou salve como rascunho
-----
+
+*** 
