@@ -17,6 +17,8 @@ Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 
 No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
 
+![Opçoes do tema](http://wiki.bireme.org/pt/img_auth.php/1/16/Opcoesdotema.PNG)
+
 * Recomendamos configurar as 2 colunas
   - Observação: No preenchimento da largura das colunas é importante digitar % ou px
   - Exemplo: 
