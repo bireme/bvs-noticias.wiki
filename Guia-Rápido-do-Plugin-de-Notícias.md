@@ -29,6 +29,7 @@ Para Logo e banner é recomendado
 * Ou utilizar um plugin específico
 
 ## Ajustar os widgets na aparência da página [Recomendações]
+*** 
 ### Área Auxiliar de topo
 
 Nessa área sugerimos os seguintes widgets:
@@ -59,52 +60,54 @@ Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu
 
 ### Coluna 1
 ***
+
 #### Ultimate Posts
 
-* Para que o ultimate posts apareça em seu site, vá para aparencia-->widgets-->Ultimate Posts --> Escolha "Coluna 1" e "Adicionar widget"
+ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets-->Ultimate Posts --> " Escolha "Coluna 1" e "Adicionar widget"
 * Na Aba Geral, preencha o campo de Título
-* Na Aba Display, no campo de título, selecione Custom, em Custom Template Name, preencha com "new-clipping"
-* Na Aba Display, no campo de Post Types, selecione news e salve
+* Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
+* Na Aba "Filter", no campo de Post Types, selecione "news" e salve
 
 ### Coluna 2
-
+*** 
 #### Archives Calendar
 
-* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->Archives Calendar --> Escolha "Coluna 2" e "Adicionar widget"
-* Deixe selecionado na Seção Post type apenas "news" e salve
+Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" Escolha "Coluna 2" e "Adicionar widget"
+* Deixe selecionado na Seção "Post type" apenas "news" e salve
 
 #### tweets
 * '''Avaliar um plugin para substituir o widget de texto'''
 
-* Ou widget de texto com o seguinte texto
+* Ou widget de texto com o seguinte çódigo
 
 <nowiki><''a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @juliotak</a>
 <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>''
 </nowiki>
 
 #### Últimos comentários
-* Para que o Comentários apareça em seu site, vá para aparencia-->widgets-->Comentários --> Escolha "Coluna 2" e "Adicionar widget"
+
+Para que o Comentários apareça em seu site, no menu lateral, vá para "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o Título, o número de comentários que irão aparecer e salve
 
 #### List Custom Taxonomy para fontes
 
-* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá em "Aparencia-->widgets-->list Custom Taxonomy" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Fontes"
 * Selecione a taxonomia como "news-source" e Salve
 
 
 #### List Custom Taxonomy para Categorias
 
-* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Categorias"
 * Selecione a taxonomia como "category" e Salve
 
 
 #### List Custom Taxonomy para Tags
 
-* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+* Para que o "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Post_Tags"
-* Selecione a taxonomia como "news-source" e Salve
+* Selecione a taxonomia como "post_tag" e Salve
 
 
 ### Nivel 2 (Widgets que aparecerão em segundo nível)
