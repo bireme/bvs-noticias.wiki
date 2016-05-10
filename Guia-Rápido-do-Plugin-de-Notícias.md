@@ -7,9 +7,8 @@ Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
 * Vai para instancia onde serão publicadas as notícias e ative o tema em: Aparencia --> temas --> BVS news
 
 ## Estruturar o layout do Site
-* Aparência --> Opçoes do tema --> Disposição
-** Recomendação 2 colunas
-*** Observação: No preenchimento da largura das colunas é importante digitar % ou px
+* Aparência --> Opçoes do tema --> Disposição - Recomendação 2 colunas
+Observação: No preenchimento da largura das colunas é importante digitar % ou px
 
 ** Habilitar as areas auxiliares
 
