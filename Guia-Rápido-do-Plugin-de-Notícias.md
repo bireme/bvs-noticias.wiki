@@ -1,12 +1,15 @@
-# Configuracões Iniciais [Perfil administrador]
-Ajustes iniciais devem ser feitos antes de começar a utilização do plugin.
+# Como ajustar o site para utilização do Plugin de noticias [Perfil administrador]
 
-Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
+Depois de instalação e ativação dos plugins é necessário fazer alguns ajustes iniciais
+
+Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 
 ***
 
 ## Habilitar o tema  BVS News
 * Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e bvs 2012
+
+
 
 * Depois "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
 
