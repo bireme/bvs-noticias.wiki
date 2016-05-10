@@ -18,10 +18,11 @@ Você ainda pode definir as cores das colunas na opção cores
 **Opção não está funcionando [Chamado ocomon 3834]**
 
 ## Definir o Logo e Banner
-*Para Logo e banner é recomendado 
-** Subir a imagem em midia
-*** Aparencia --> widgets --> Área Logo e Banner
-*** Adicionar um widget de texto para essa área e criar código html e classe de CSS de acordo com padrão informado
+
+Para Logo e banner é recomendado 
+* Subir a imagem em midia
+* Depois vá para o menu lateral, selecione  "Aparencia --> widgets"
+* Adicionar um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
 
 '''Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html '''
 
@@ -35,11 +36,12 @@ Como sugestão você pode colocar:
 
 #### Menu personalizado
 
-Para fazer isso o primeiro passo é criar um menu. Existem várias possibilidades de itens para o menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um link e uma página.
+Para fazer isso o primeiro passo é criar um menu. Existem várias possibilidades de itens para o menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um menu com um link e uma página.
 
-* Para página é necessário criar a página antes.  para criar página utilize no menu principal do seu site "Páginas --> Adicionar Nova" Preencha o título e o seu conteúdo e publique.
-* Voltando ao menu, vá para "Aparência--> Menu--> em Nome do Menu --> digite o nome do menu, exemplo "top-menu" --> Criar e [ENTER]". Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
-*  Volte para Aparência --> Widgets --> em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
+* Para página é necessário criar a página antes.  Para criar página utilize no menu principal do seu site  "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
+* Para criar o Menu, vá para "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> "Criar " e [ENTER]".
+* Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
+*  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado" De um título e selecione o menu que você quer seja publicado.
 
 #### Meta Slider
