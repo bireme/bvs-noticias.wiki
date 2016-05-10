@@ -1,0 +1,142 @@
+= Configuracões Iniciais =
+== Sub-site ou Página Principal ==
+Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
+== Habilitar o tema  BVS News ==
+* Na administração da Rede, habilite o tema que vc irá usar, no caso BVS News e bvs 2012
+* Vai para instancia onde serão publicadas as notícias e ative o tema em: Aparencia --> temas --> BVS news
+
+== Estruturar o layout do Site ==
+* Aparência --> Opçoes do tema --> Disposição
+** Recomendação 2 colunas
+*** Observação: No preenchimento da largura das colunas é importante digitar % ou px
+
+** Habilitar as areas auxiliares
+
+Você ainda pode definir as cores das colunas na opção cores
+
+''' Opção não está funcionando [Chamado ocomon 3834]'''
+
+== Definir o Logo e Banner ==
+*Para Logo e banner é recomendado 
+** Subir a imagem em midia
+*** Aparencia --> widgets --> Área Logo e Banner
+*** Adicionar um widget de texto para essa área e criar código html e classe de CSS de acordo com padrão informado
+
+'''Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html '''
+
+Ou utilizar um plugin específico
+
+== Ajustar os widgets na aparência da página ==
+=== Cabeçalho ===
+=== Área Auxiliar de topo===
+
+Como sugestão você pode colocar:
+
+==== Menu personalizado ====
+
+Para fazer isso o primeiro passo é criar um menu. Existem várias possibilidades de itens para o menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um link e uma página.
+
+* Para página é necessário criar a página antes.  para criar página utilize no menu principal do seu site "Páginas --> Adicionar Nova" Preencha o título e o seu conteúdo e publique.
+* Voltando ao menu, vá para "Aparência--> Menu--> em Nome do Menu --> digite o nome do menu, exemplo "top-menu" --> Criar e [ENTER]". Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
+*  Volte para Aparência --> Widgets --> em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
+* No widget "Menu Personalizado" De um título e selecione o menu que você quer seja publicado.
+
+==== Meta Slider ====
+* Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu principal.
+** Crie a sua apresentação (+)
+*** Suba as imagens ou indique as que já tem na sua biblioteca de midia e adicione na apresentação.  Preencha com os campos básicos
+*** Para que as apresentações ocupem toda a largura da pagina, indique em "Flex Slider" em largura 1000px e altura 320. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, formate o posicionamento em opções avançadas
+* Para que o meta-slider apareça em seu site, vá para aparencia-->widgets-->meta slider --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+** Para incluir vá para "Area Auxiliar de Topo", em "Meta slider" e Selecione a Apresentação desejada
+
+==== Pesquisar ====
+
+* Para que o widget de Pesquisa apareça em seu site, vá para aparencia-->widgets-->pesquisa --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+ 
+[image]
+
+
+=== Coluna 1 ===
+
+==== Ultimate Posts ====
+
+* Para que o ultimate posts apareça em seu site, vá para aparencia-->widgets-->Ultimate Posts --> Escolha "Coluna 1" e "Adicionar widget"
+* Na Aba Geral, preencha o campo de Título
+* Na Aba Display, no campo de título, selecione Custom, em Custom Template Name, preencha com "new-clipping"
+* Na Aba Display, no campo de Post Types, selecione news e salve
+
+=== Coluna 2 ===
+
+==== Archives Calendar ====
+
+* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->Archives Calendar --> Escolha "Coluna 2" e "Adicionar widget"
+* Deixe selecionado na Seção Post type apenas "news" e salve
+
+==== tweets ====
+* '''Avaliar um plugin para substituir o widget de texto'''
+
+* Ou widget de texto com o seguinte texto
+
+<nowiki><''a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @juliotak</a>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>''
+</nowiki>
+
+==== Últimos comentários ====
+* Para que o Comentários apareça em seu site, vá para aparencia-->widgets-->Comentários --> Escolha "Coluna 2" e "Adicionar widget"
+* Preencha o Título, o número de comentários que irão aparecer e salve
+
+==== List Custom Taxonomy para fontes====
+
+* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+* Preencha o título - Exemplo "Fontes"
+* Selecione a taxonomia como "news-source" e Salve
+
+
+==== List Custom Taxonomy para Categorias ====
+
+* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+* Preencha o título - Exemplo "Categorias"
+* Selecione a taxonomia como "category" e Salve
+
+
+==== List Custom Taxonomy para Tags ====
+
+* Para que o Archives Calendar apareça em seu site, vá para aparencia-->widgets-->listen Custom Taxonomy --> Escolha "Coluna 2" e "Adicionar widget"
+* Preencha o título - Exemplo "Post_Tags"
+* Selecione a taxonomia como "news-source" e Salve
+
+
+=== Nivel 2 (Widgets que aparecerão em segundo nível) ===
+
+Nesse caso foi replicado os mesmos widgets que apareceram na coluna 2
+
+Veja as configurações dos widgets da coluna 2
+
+= Como publicar uma noticia ou clipping =
+== Notícias ==
+* No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
+* Preencha o "Título" da Notícia
+* Seleciona se é uma "Noticia Original ou um Clip de Noticias"
+* Abaixo dessa opção, preencha com a noticia que você quer publicar 
+* Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
+* Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
+* No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
+* Se quiser já publicar, clique em publicar ou salve como rascunho
+----
+== Clipping de Notícias ==
+
+* Para o Clipping de noticias, é importante que antes você cadastre as fontes das noticias. 
+** No menu lateral --> Noticias --> Fontes e Preencha os campos de "Nome" e "Slug" e "Adicione Nova Fonte"
+* Depois No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
+* Preencha o "Título" do clipping
+* Seleciona se é uma "Noticia Original ou um Clip de Noticias"
+* Escolha a "Fonte da Noticia" preenchido anteriormente.
+* Preencha a "URL da Fonte"
+* Preencha o "Autor" da Noticia
+* Preencha a "Data da Publicação" da notícia na Fonte
+* Cole ou copie a noticia no campo abaixo
+* Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
+* Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
+* No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
+* Se quiser já publicar, clique em publicar ou salve como rascunho
+----
