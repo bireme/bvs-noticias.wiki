@@ -36,6 +36,11 @@ Você ainda pode definir as cores das colunas na aba de "Cores"
 Para adicionar o Logo e o banner é recomendado 
 * Subir a imagem em midia
 * Depois vá para o menu lateral, Navegue em  "Aparencia --> widgets"
+
+![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
+
+![](http://wiki.bireme.org/pt/img_auth.php/3/3d/Widgetdetexto.PNG)
+
 * Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
  Exemplo  para colocar no widget de texto: 
 
