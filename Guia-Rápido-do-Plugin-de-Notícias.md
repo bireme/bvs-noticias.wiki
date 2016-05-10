@@ -1,4 +1,5 @@
 # Configuracões Iniciais
+***
 ## Sub-site ou Página Principal
 Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
 ## Habilitar o tema  BVS News
