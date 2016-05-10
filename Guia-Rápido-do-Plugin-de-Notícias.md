@@ -18,14 +18,14 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
 * Recomendamos configurar as 2 colunas
   - Observação: No preenchimento da largura das colunas é importante digitar % ou px
   - Exemplo: 
-  > -- largura da coluna 1 = 69%
-  >   -- Largura da coluna 2 = 27%
+  -- largura da coluna 1 = 69%
+  -- Largura da coluna 2 = 27%
 
-* Habilitar as areas auxiliares
+* Habilite as areas auxiliares
 
 Você ainda pode definir as cores das colunas na aba de "Cores"
 
-** Opção não está funcionando [Chamado ocomon 3834]**
+*** Opção não está funcionando [Chamado ocomon 3834] ***
 
 ## Configurar o Logo e Banner
 
@@ -36,12 +36,13 @@ Para adicionar o Logo e o banner é recomendado
  Exemplo  para colocar no widget de texto: 
 
   ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
+  ` <div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
 
 *** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
 
 * Ou utilizar um plugin específico
 
-## Ajustar os widgets na aparência da página [Recomendações]
+## Como ajustar os widgets na aparência da página [Recomendações]
 *** 
 ### Área Auxiliar de topo
 
@@ -51,21 +52,26 @@ Nessa área sugerimos os seguintes widgets:
 
 Para criar um menu existem várias opções para utilizar no menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um menu com um link e uma página.
 
-* No caso de página é necessário criar a página antes.  Para criar página utilize o menu lateral do seu site e vá para "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
-* Para criar o Menu, vá para "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> " Criar e [ENTER]".
+* No caso de página é necessário criar a página antes. 
+   Para criar página utilize o menu lateral do seu site e navegue em  "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
+* Para criar o Menu, no menu lateral, nevegue em "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> " Criar e [ENTER]".
 * Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
 
 *  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
-* No widget "Menu Personalizado" De um título e selecione o menu que você quer seja publicado.
+* No widget "Menu Personalizado", preencha o campo de título e selecione o menu que você quer seja publicado e salve.
 
 #### Meta Slider
 
-Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu principal.
-* Crie a sua apresentação (Ícone +)
+Primeiro passo para utilizar esse plugin é configurá-lo.
+
+No menu lateral, selecione "Meta Slider"
+* Crie a sua apresentação clicando no icone "+"
 * Suba as imagens ou indique as que já tem na sua biblioteca de midia e adicione na apresentação.  Preencha com os campos básicos
 * Para que as apresentações ocupem toda a largura da pagina indique em "Flex Slider", largura 1000px e altura 320. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, formate em "opções avançadas"
-* Para que o meta-slider apareça em seu site, vá para o Menu lateral  e em "Aparencia-->widgets-->meta slider --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
-   Para configuraro widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a Apresentação desejada
+
+Após essas configurações iniciais siga as instruções abaixo:
+* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+* Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a Apresentação desejada
 
 #### Pesquisar
 
