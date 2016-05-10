@@ -9,6 +9,7 @@ Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 ## Habilitar o tema  BVS News
 * Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e BVS 2012
 
+![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/0/03/Networkadmin.png)
 
 
 * Depois "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
