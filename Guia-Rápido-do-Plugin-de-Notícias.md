@@ -17,7 +17,7 @@ Você ainda pode definir as cores das colunas na opção cores
 
 **Opção não está funcionando [Chamado ocomon 3834]**
 
-## Definir o Logo e Banner
+## Configurar o Logo e Banner
 
 Para Logo e banner é recomendado 
 * Subir a imagem em midia
@@ -26,10 +26,9 @@ Para Logo e banner é recomendado
 
 '''Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html '''
 
-Ou utilizar um plugin específico
+* Ou utilizar um plugin específico
 
-## Ajustar os widgets na aparência da página
-### Cabeçalho
+## Ajustar os widgets na aparência da página [Recomendações]
 ### Área Auxiliar de topo
 
 Nessa área sugerimos os seguintes widgets:
@@ -45,21 +44,21 @@ Para criar um menu existem várias opções para utilizar no menu, tais como Pá
 *  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado" De um título e selecione o menu que você quer seja publicado.
 
-
 #### Meta Slider
-* Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu principal.
-** Crie a sua apresentação (+)
-*** Suba as imagens ou indique as que já tem na sua biblioteca de midia e adicione na apresentação.  Preencha com os campos básicos
-*** Para que as apresentações ocupem toda a largura da pagina, indique em "Flex Slider" em largura 1000px e altura 320. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, formate o posicionamento em opções avançadas
-* Para que o meta-slider apareça em seu site, vá para aparencia-->widgets-->meta slider --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
-** Para incluir vá para "Area Auxiliar de Topo", em "Meta slider" e Selecione a Apresentação desejada
+
+Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu principal.
+* Crie a sua apresentação (Ícone +)
+* Suba as imagens ou indique as que já tem na sua biblioteca de midia e adicione na apresentação.  Preencha com os campos básicos
+* Para que as apresentações ocupem toda a largura da pagina indique em "Flex Slider", largura 1000px e altura 320. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, formate em "opções avançadas"
+* Para que o meta-slider apareça em seu site, vá para o Menu lateral  e em "Aparencia-->widgets-->meta slider --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+   Para configuraro widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a Apresentação desejada
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa apareça em seu site, vá para aparencia-->widgets-->pesquisa --> Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 
 ### Coluna 1
-
+***
 #### Ultimate Posts
 
 * Para que o ultimate posts apareça em seu site, vá para aparencia-->widgets-->Ultimate Posts --> Escolha "Coluna 1" e "Adicionar widget"
