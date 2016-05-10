@@ -3,9 +3,9 @@
 ## Sub-site ou Página Principal
 Voce pode utilizar o plugin de noticias na pagina principal ou em um subsite.
 ## Habilitar o tema  BVS News
-* Na administração da Rede, habilite o tema que vc irá usar, no caso BVS News e bvs 2012
+* Na "administração da Rede", habilite o tema que vc irá usar, no caso BVS News e bvs 2012
 
-* No site onde serão publicadas as notícias e ative o tema em: "Aparencia --> temas -->"  Habilite "BVS news e bvs 2012"
+* "No site" onde serão publicadas as notícias e ative o tema em: "Aparencia --> temas -->"  Habilite "BVS news"
 
 ## Estruturar o layout do Site
 Menu Lateral -->  "Aparência --> Opçoes do tema --> Disposição"
