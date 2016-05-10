@@ -34,6 +34,7 @@ Para adicionar o Logo e o banner é recomendado
 * Depois vá para o menu lateral, Navegue em  "Aparencia --> widgets"
 * Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
  Exemplo  para colocar no widget de texto: 
+
   ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
 
 *** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
