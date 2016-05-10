@@ -79,7 +79,7 @@ Após essas configurações iniciais siga as instruções abaixo:
 * Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 
 ### Coluna 1
-Para coluna 1, recomendamos:
+Para coluna 1 recomendamos:
 
 ***
 
@@ -102,9 +102,8 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 
 * Ou widget de texto com o seguinte çódigo
 
-<nowiki><''a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @juliotak</a>
-<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>''
-</nowiki>
+'<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>'
 
 #### Últimos comentários
 
