@@ -7,28 +7,34 @@ Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 ***
 
 ## Habilitar o tema  BVS News
-* Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e bvs 2012
-
-
+* Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e BVS 2012
 
 * Depois "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
 
 ## Estruturar o layout do Site
 
-Menu Lateral -->  "Aparência --> Opçoes do tema --> Disposição"
-* Recomendação 2 colunas  - Observação: No preenchimento da largura das colunas é importante digitar % ou px
+No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
+
+* Recomendamos configurar as 2 colunas
+  - Observação: No preenchimento da largura das colunas é importante digitar % ou px
+  - Exemplo: 
+  -- largura da coluna 1 = 69%
+  -- Largura da coluna 2 = 27%
+
 * Habilitar as areas auxiliares
 
-Você ainda pode definir as cores das colunas na opção cores
+Você ainda pode definir as cores das colunas na aba de "Cores"
 
 ** Opção não está funcionando [Chamado ocomon 3834]**
 
 ## Configurar o Logo e Banner
 
-Para Logo e banner é recomendado 
+Para adicionar o Logo e o banner é recomendado 
 * Subir a imagem em midia
-* Depois vá para o menu lateral, selecione  "Aparencia --> widgets"
-* Adicionar um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
+* Depois vá para o menu lateral, Navegue em  "Aparencia --> widgets"
+* Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
+ Exemplo  para colocar no widget de texto: 
+  ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
 
 *** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
 
