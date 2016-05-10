@@ -18,8 +18,8 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
 * Recomendamos configurar as 2 colunas
   - Observação: No preenchimento da largura das colunas é importante digitar % ou px
   - Exemplo: 
-  -- largura da coluna 1 = 69%
-  -- Largura da coluna 2 = 27%
+  > -- largura da coluna 1 = 69%
+  >   -- Largura da coluna 2 = 27%
 
 * Habilitar as areas auxiliares
 
