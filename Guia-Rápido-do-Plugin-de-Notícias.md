@@ -32,17 +32,19 @@ Ou utilizar um plugin específico
 ### Cabeçalho
 ### Área Auxiliar de topo
 
-Como sugestão você pode colocar:
+Nessa área sugerimos os seguintes widgets:
 
 #### Menu personalizado
 
-Para fazer isso o primeiro passo é criar um menu. Existem várias possibilidades de itens para o menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um menu com um link e uma página.
+Para criar um menu existem várias opções para utilizar no menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um menu com um link e uma página.
 
-* Para página é necessário criar a página antes.  Para criar página utilize no menu principal do seu site  "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
-* Para criar o Menu, vá para "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> "Criar " e [ENTER]".
+* No caso de página é necessário criar a página antes.  Para criar página utilize o menu lateral do seu site e vá para "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
+* Para criar o Menu, vá para "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> " Criar e [ENTER]".
 * Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
+
 *  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado" De um título e selecione o menu que você quer seja publicado.
+
 
 #### Meta Slider
 * Primeiro passo é configurar o plugin Metaslider. O icone do plugin fica no menu principal.
