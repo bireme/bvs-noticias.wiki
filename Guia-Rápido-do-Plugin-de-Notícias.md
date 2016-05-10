@@ -79,11 +79,13 @@ Após essas configurações iniciais siga as instruções abaixo:
 * Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 
 ### Coluna 1
+Para coluna 1, recomendamos:
+
 ***
 
 #### Ultimate Posts
 
- Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets-->Ultimate Posts --> " Escolha "Coluna 1" e "Adicionar widget"
+Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " Escolha "Coluna 1" e "Adicionar widget"
 * Na Aba Geral, preencha o campo de Título
 * Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
 * Na Aba "Filter", no campo de Post Types, selecione "news" e salve
