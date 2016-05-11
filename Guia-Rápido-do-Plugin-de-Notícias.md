@@ -77,6 +77,9 @@ Para criar um menu existem várias opções para utilizar no menu, tais como Pá
 *  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado", preencha o campo de título e selecione o menu que você quer seja publicado e salve.
 
+
+![Widget de menu personalizado](http://wiki.bireme.org/en/img_auth.php/a/a4/Widget-menu-personalizado.PNG)
+
 #### Meta Slider
 
 Primeiro passo para utilizar esse plugin é configurá-lo.
