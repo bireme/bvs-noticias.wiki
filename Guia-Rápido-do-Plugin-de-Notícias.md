@@ -155,6 +155,7 @@ Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá 
 * Preencha o título - Exemplo "Categorias"
 * Selecione a taxonomia como "category" e Salve
 
+![Taxonomia de categorias](http://wiki.bireme.org/en/img_auth.php/4/4f/Widget_taxonomy_categorias.PNG)
 
 #### List Custom Taxonomy para Tags
 
