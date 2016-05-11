@@ -27,9 +27,10 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
   * largura da coluna 1 = 69%
   * Largura da coluna 2 = 27%
 
-![Formulario de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
-
 * Habilite também as areas auxiliares
+
+
+![Formulario de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
 
 Você ainda pode definir as cores das colunas na aba de "Cores"
 
@@ -37,7 +38,7 @@ Você ainda pode definir as cores das colunas na aba de "Cores"
 
 ## Configurar o Logo e Banner
 
-Para adicionar o Logo e o banner é recomendado 
+Para adicionar o logo e o banner é recomendado 
 * Subir a imagem em midia
 
 ![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
@@ -97,13 +98,13 @@ No menu lateral, selecione "Meta Slider"
 
 Após essas configurações iniciais siga as instruções abaixo:
 * Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
-* Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a Apresentação desejada
+* Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a apresentação desejada
 
 ![widget Meta slider](http://wiki.bireme.org/en/img_auth.php/e/ea/Widget_meta_slider.PNG)
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 
 ![widget pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
 
@@ -135,21 +136,21 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 #### tweets
 * '''Avaliar um plugin para substituir o widget de texto'''
 
-* Ou widget de texto com o seguinte código
+* Ou adicione um widget de texto com o seguinte código
 
 '<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
 <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>'
 
 #### Últimos comentários
 
-Para que o Comentários apareça em seu site, no menu lateral, vá para "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
-* Preencha o Título, o número de comentários que irão aparecer e salve
+Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
+* Preencha o campo de "Título" e "o número de comentários" que irão ser exibido e salve
 
 ![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
 
 #### List Custom Taxonomy para fontes
 
-Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá em "Aparencia-->widgets-->list Custom Taxonomy" Escolha "Coluna 2" e "Adicionar widget"
+Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->list Custom Taxonomy" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Fontes"
 * Selecione a taxonomia como "news-source" e Salve
 
@@ -158,7 +159,7 @@ Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá 
 
 #### List Custom Taxonomy para Categorias
 
-* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
+* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Categorias"
 * Selecione a taxonomia como "category" e Salve
 
@@ -185,10 +186,10 @@ Veja as configurações dos widgets da coluna 2
 ![Adicionar noticias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
 * Preencha o "Título" da Notícia
-* Seleciona se é uma "Noticia Original ou um Clip de Noticias"
+* Selecione se é uma "Noticia Original ou um Clip de Noticias"
 * Abaixo dessa opção, preencha com a noticia que você quer publicar 
 * Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
-* Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
+* Selecione ou adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
 * No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
 * Se quiser já publicar, clique em publicar ou salve como rascunho
 
