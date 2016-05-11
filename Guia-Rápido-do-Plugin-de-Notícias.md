@@ -184,6 +184,9 @@ Veja as configurações dos widgets da coluna 2
 * Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
 * No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
 * Se quiser já publicar, clique em publicar ou salve como rascunho
+
+![Formulário de noticias](http://wiki.bireme.org/en/img_auth.php/0/07/Publicarnoticias.PNG)
+
 ----
 ## Clipping de Notícias
 
