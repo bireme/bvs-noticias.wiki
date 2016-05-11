@@ -193,7 +193,7 @@ Veja as configurações dos widgets da coluna 2
 * Para o Clipping de noticias, é importante que antes você cadastre as fontes das noticias. 
 ** No menu lateral --> Noticias --> Fontes e Preencha os campos de "Nome" e "Slug" e "Adicione Nova Fonte"
 
-![Adicionar fontes](http://wiki.bireme.org/en/img_auth.php/c/cc/Adicionar_fontes.PNG) ![Formulário de fontes]!(http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
+![Adicionar fontes](http://wiki.bireme.org/en/img_auth.php/c/cc/Adicionar_fontes.PNG), ![Formulário de fontes]!(http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 * Depois No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
 * Preencha o "Título" do clipping
 * Seleciona se é uma "Noticia Original ou um Clip de Noticias"
