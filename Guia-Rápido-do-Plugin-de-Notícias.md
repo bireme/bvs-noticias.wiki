@@ -27,6 +27,8 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
   * largura da coluna 1 = 69%
   * Largura da coluna 2 = 27%
 
+![Formulario de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
+
 * Habilite também as areas auxiliares
 
 Você ainda pode definir as cores das colunas na aba de "Cores"
