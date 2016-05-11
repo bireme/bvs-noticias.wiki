@@ -122,6 +122,9 @@ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "ap
 Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" Escolha "Coluna 2" e "Adicionar widget"
 * Deixe selecionado na Seção "Post type" apenas "news" e salve
 
+![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
+
+
 #### tweets
 * '''Avaliar um plugin para substituir o widget de texto'''
 
