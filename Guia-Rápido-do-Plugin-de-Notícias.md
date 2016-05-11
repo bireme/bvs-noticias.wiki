@@ -128,7 +128,7 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 #### tweets
 * '''Avaliar um plugin para substituir o widget de texto'''
 
-* Ou widget de texto com o seguinte çódigo
+* Ou widget de texto com o seguinte código
 
 '<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
 <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>'
@@ -138,11 +138,15 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 Para que o Comentários apareça em seu site, no menu lateral, vá para "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o Título, o número de comentários que irão aparecer e salve
 
+
+
 #### List Custom Taxonomy para fontes
 
 Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá em "Aparencia-->widgets-->list Custom Taxonomy" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Fontes"
 * Selecione a taxonomia como "news-source" e Salve
+
+![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/0/0f/Widget-listtaxonomy_ta.PNG)
 
 
 #### List Custom Taxonomy para Categorias
