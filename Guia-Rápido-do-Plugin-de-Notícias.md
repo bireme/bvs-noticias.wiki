@@ -89,6 +89,11 @@ No menu lateral, selecione "Meta Slider"
 * Suba as imagens ou indique as que já tem na sua biblioteca de midia e adicione na apresentação.  Preencha com os campos básicos
 * Para que as apresentações ocupem toda a largura da pagina indique em "Flex Slider", largura 1000px e altura 320. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, formate em "opções avançadas"
 
+
+![Plugin Meta slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
+
+
+
 Após essas configurações iniciais siga as instruções abaixo:
 * Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 * Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a Apresentação desejada
