@@ -138,7 +138,7 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 Para que o Comentários apareça em seu site, no menu lateral, vá para "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
 * Preencha o Título, o número de comentários que irão aparecer e salve
 
-
+![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
 
 #### List Custom Taxonomy para fontes
 
