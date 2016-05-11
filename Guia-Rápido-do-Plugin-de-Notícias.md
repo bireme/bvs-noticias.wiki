@@ -70,6 +70,10 @@ Para criar um menu existem várias opções para utilizar no menu, tais como Pá
 * Para criar o Menu, no menu lateral, nevegue em "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> " Criar e [ENTER]".
 * Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
 
+![Menu do wp](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
+
+
+
 *  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado", preencha o campo de título e selecione o menu que você quer seja publicado e salve.
 
