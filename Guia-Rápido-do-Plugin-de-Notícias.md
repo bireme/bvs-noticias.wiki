@@ -97,14 +97,14 @@ No menu lateral, selecione "Meta Slider"
 ![Plugin Meta slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
 
 Após essas configurações iniciais siga as instruções abaixo:
-* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Selecione "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" selecione "Área Auxiliar de Topo" e "Adicionar widget"
 * Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a apresentação desejada
 
 ![widget Meta slider](http://wiki.bireme.org/en/img_auth.php/e/ea/Widget_meta_slider.PNG)
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" Selecione "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" selecione "Área Auxiliar de Topo" e "Adicionar widget"
 
 ![widget pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
 
@@ -115,7 +115,7 @@ Para coluna 1 recomendamos:
 
 #### Ultimate Posts
 
-Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " Selecione "Coluna 1" e "Adicionar widget"
+Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " selecione "Coluna 1" e "Adicionar widget"
 * Na Aba Geral, preencha o campo de Título
 * Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
 * Na Aba "Filter", no campo de Post Types, selecione "news" e salve
@@ -127,7 +127,7 @@ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "ap
 *** 
 #### Archives Calendar
 
-Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" Selecione "Coluna 2" e "Adicionar widget"
+Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" selecione "Coluna 2" e "Adicionar widget"
 * Deixe selecionado na Seção "Post type" apenas "news" e salve
 
 ![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
@@ -143,7 +143,7 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 
 #### Últimos comentários
 
-Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->Comentários" Selecione "Coluna 2" e "Adicionar widget"
+Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->comentários" selecione "Coluna 2" e "Adicionar widget"
 * Preencha o campo de "Título" e "o número de comentários" que irão ser exibido e salve
 
 ![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
