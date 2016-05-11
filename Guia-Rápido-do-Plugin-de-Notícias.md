@@ -174,6 +174,9 @@ Veja as configurações dos widgets da coluna 2
 # Como publicar uma noticia ou clipping
 ## Notícias
 * No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
+
+![Adicionar noticias] (http://wiki.bireme.org/en/index.php/File:Addnoticias.PNG)
+
 * Preencha o "Título" da Notícia
 * Seleciona se é uma "Noticia Original ou um Clip de Noticias"
 * Abaixo dessa opção, preencha com a noticia que você quer publicar 
