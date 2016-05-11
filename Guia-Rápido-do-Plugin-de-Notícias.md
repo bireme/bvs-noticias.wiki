@@ -1,8 +1,6 @@
 # Como ajustar o site para utilização do Plugin de noticias
 
-Depois de instalação e ativação dos plugins é necessário fazer ajustes iniciais
-
-**Essas atividades devem ser feitas pelo administrador do WordPress**
+Depois de instalação e ativação dos plugins é necessário fazer ajustes iniciais. **Essas atividades devem ser feitas pelo administrador do WordPress**
 
 Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 
@@ -13,7 +11,9 @@ Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
 
-* Depois "No site" onde serão publicadas as notícias, ative o tema no menu lateral em "Aparencia --> temas -->"  Ative "BVS news"
+* Depois no site onde serão publicadas as notícias ative o tema. No menu lateral navegue em "Aparencia --> temas -->"  Ative "BVS news"
+
+***
 
 ## Estruturar o layout do Site
 
@@ -21,22 +21,25 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
 
 ![Opçoes do tema](http://wiki.bireme.org/pt/img_auth.php/1/16/Opcoesdotema.PNG)
 
-* Recomendamos configurar as 2 colunas
+* Recomendamos configurar com  2 colunas
   - Observação: No preenchimento da largura das colunas é importante digitar % ou px
   - Exemplo: 
   * largura da coluna 1 = 69%
   * Largura da coluna 2 = 27%
 
-* Habilite as areas auxiliares
+* Habilite também as areas auxiliares
 
 Você ainda pode definir as cores das colunas na aba de "Cores"
 
-*** Opção não está funcionando [Chamado ocomon 3834] ***
+** Opção não está funcionando [Chamado ocomon 3834] **
 
 ## Configurar o Logo e Banner
 
 Para adicionar o Logo e o banner é recomendado 
 * Subir a imagem em midia
+
+![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
+
 * Depois vá para o menu lateral, Navegue em  "Aparencia --> widgets"
 
 ![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
