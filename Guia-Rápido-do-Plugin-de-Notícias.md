@@ -80,7 +80,7 @@ Para criar um menu existem várias opções para utilizar no menu, tais como Pá
 
 ![Menu do wp](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
 
-*  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", escolha "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
+*  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", selecione "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
 * No widget "Menu Personalizado", preencha o campo de título e selecione o menu que você quer seja publicado e salve.
 
 ![Widget de menu personalizado](http://wiki.bireme.org/en/img_auth.php/a/a4/Widget-menu-personalizado.PNG)
@@ -97,14 +97,14 @@ No menu lateral, selecione "Meta Slider"
 ![Plugin Meta slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
 
 Após essas configurações iniciais siga as instruções abaixo:
-* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" Selecione "Área Auxiliar de Topo" e "Adicionar widget"
 * Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a apresentação desejada
 
 ![widget Meta slider](http://wiki.bireme.org/en/img_auth.php/e/ea/Widget_meta_slider.PNG)
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" Selecione "Área Auxiliar de Topo" e "Adicionar widget"
 
 ![widget pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
 
@@ -115,7 +115,7 @@ Para coluna 1 recomendamos:
 
 #### Ultimate Posts
 
-Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " Escolha "Coluna 1" e "Adicionar widget"
+Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " Selecione "Coluna 1" e "Adicionar widget"
 * Na Aba Geral, preencha o campo de Título
 * Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
 * Na Aba "Filter", no campo de Post Types, selecione "news" e salve
@@ -127,7 +127,7 @@ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "ap
 *** 
 #### Archives Calendar
 
-Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" Escolha "Coluna 2" e "Adicionar widget"
+Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" Selecione "Coluna 2" e "Adicionar widget"
 * Deixe selecionado na Seção "Post type" apenas "news" e salve
 
 ![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
@@ -143,14 +143,14 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 
 #### Últimos comentários
 
-Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->Comentários" Escolha "Coluna 2" e "Adicionar widget"
+Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->Comentários" Selecione "Coluna 2" e "Adicionar widget"
 * Preencha o campo de "Título" e "o número de comentários" que irão ser exibido e salve
 
 ![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
 
 #### List Custom Taxonomy para fontes
 
-Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->list Custom Taxonomy" Escolha "Coluna 2" e "Adicionar widget"
+Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->list Custom Taxonomy" selecione "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Fontes"
 * Selecione a taxonomia como "news-source" e Salve
 
@@ -159,7 +159,7 @@ Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral naveg
 
 #### List Custom Taxonomy para Categorias
 
-* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
+* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Categorias"
 * Selecione a taxonomia como "category" e Salve
 
@@ -167,7 +167,7 @@ Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral naveg
 
 #### List Custom Taxonomy para Tags
 
-* Para que o "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", Escolha "Coluna 2" e "Adicionar widget"
+* Para que o "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
 * Preencha o título - Exemplo "Post_Tags"
 * Selecione a taxonomia como "post_tag" e Salve
 
@@ -206,7 +206,7 @@ Veja as configurações dos widgets da coluna 2
 * Depois No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
 * Preencha o "Título" do clipping
 * Seleciona se é uma "Noticia Original ou um Clip de Noticias"
-* Escolha a "Fonte da Noticia" preenchido anteriormente.
+* Selecione a "Fonte da Noticia" preenchido anteriormente.
 * Preencha a "URL da Fonte"
 * Preencha o "Autor" da Noticia
 * Preencha a "Data da Publicação" da notícia na Fonte
