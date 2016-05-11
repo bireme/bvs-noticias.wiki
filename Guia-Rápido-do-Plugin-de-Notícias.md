@@ -2,16 +2,16 @@
 
 Depois de instalação e ativação dos plugins é necessário fazer ajustes iniciais. **Essas atividades devem ser feitas pelo administrador do WordPress**
 
-Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
+Voce pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 ***
 
-## Habilitar o tema  BVS News
-* Na "administração da Rede", habilite o tema que você irá usar, no caso BVS News e BVS 2012
+## Habilitar o tema BVS News
+* Na "Administração da Rede", habilite o tema que você irá usar, no caso BVS News e BVS 2012
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
 
-* Depois no site onde serão publicadas as notícias ative o tema. No menu lateral navegue em "Aparencia --> temas -->"  Ative "BVS news"
+* Depois no site onde serão publicadas as notícias ative o tema. No menu lateral navegue em "Aparência --> Temas -->"  ative "BVS news"
 
 ***
 
@@ -27,8 +27,7 @@ No Menu Lateral navegue em  ""Aparência --> Opções do tema --> Disposição"
   * largura da coluna 1 = 69%
   * Largura da coluna 2 = 27%
 
-* Habilite também as areas auxiliares
-
+* Habilite também as áreas auxiliares
 
 ![Formulario de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
 
@@ -39,19 +38,19 @@ Você ainda pode definir as cores das colunas na aba de "Cores"
 ## Configurar o Logo e Banner
 
 Para adicionar o logo e o banner é recomendado 
-* Subir a imagem em midia
+* Subir a imagem em "Midia"
 
 ![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
 
-* Depois vá para o menu lateral, Navegue em  "Aparencia --> widgets"
+* Depois vá para o menu lateral, navegue em  "Aparência --> Widgets"
 
 ![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
 
-* Adicione um widget de texto para Área de "Logo" e "Banner" e criar código html e classe de CSS de acordo com padrão informado
+* Adicione um widget de texto para Área de "Logo" e "Banner" e crie código html e classe de CSS 
 
 ![](http://wiki.bireme.org/pt/img_auth.php/3/3d/Widgetdetexto.PNG)
 
- Exemplo  para colocar no widget de texto: 
+ Exemplo para colocar no widget de texto: 
 
   ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
 
@@ -75,13 +74,13 @@ Para criar um menu existem várias opções para utilizar no menu, tais como Pá
 
 * No caso de página é necessário criar a página antes. 
    Para criar página utilize o menu lateral do seu site e navegue em  "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
-* Para criar o Menu, no menu lateral, nevegue em "Aparência--> Menu--> em Nome do Menu", Digite o nome do menu: exemplo "top-menu" --> " Criar e [ENTER]".
+* Para criar o Menu, no menu lateral, navegue em "Aparência--> Menu--> em Nome do Menu", Complete "o nome do menu": exemplo "top-menu" --> " Criar e [ENTER]".
 * Na estrutura do Menu, remova ou adicione o itens que você quer que apareça no menu. Salve as alterações
 
 ![Menu do wp](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
 
-*  Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", selecione "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
-* No widget "Menu Personalizado", preencha o campo de título e selecione o menu que você quer seja publicado e salve.
+* Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", selecione "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
+* No widget "Menu Personalizado", preencha o campo de "Título" e selecione o menu que você quer que seja publicado e Salve.
 
 ![Widget de menu personalizado](http://wiki.bireme.org/en/img_auth.php/a/a4/Widget-menu-personalizado.PNG)
 
@@ -97,14 +96,14 @@ No menu lateral, selecione "Meta Slider"
 ![Plugin Meta slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
 
 Após essas configurações iniciais siga as instruções abaixo:
-* Para que o meta-slider apareça em seu site, vá para o Menu lateral navegue  em "Aparencia-->widgets-->meta slider" selecione "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o meta-slider apareça em seu site, vá para o menu lateral navegue  em "Aparencia-->Widgets-->Meta Slider" selecione "Área Auxiliar de Topo" e "Adicionar widget"
 * Para configurar widget, vá para "Area Auxiliar de Topo", Clique em "Meta slider" e selecione a apresentação desejada
 
 ![widget Meta slider](http://wiki.bireme.org/en/img_auth.php/e/ea/Widget_meta_slider.PNG)
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "aparencia-->widgets-->pesquisa -->" selecione "Área Auxiliar de Topo" e "Adicionar widget"
+* Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e navegue em "Aparencia-->Widgets-->Pesquisa -->" selecione "Área Auxiliar de Topo" e "Adicionar widget"
 
 ![widget pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
 
@@ -115,10 +114,10 @@ Para coluna 1 recomendamos:
 
 #### Ultimate Posts
 
-Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "aparencia-->widgets--> Ultimate Posts --> " selecione "Coluna 1" e "Adicionar widget"
-* Na Aba Geral, preencha o campo de Título
-* Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
-* Na Aba "Filter", no campo de Post Types, selecione "news" e salve
+Para que o widget ultimate posts apareça em seu site, vá para o menu lateral e navegue em  "Aparencia-->Widgets--> Ultimate Posts --> " selecione "Coluna 1" e "Adicionar widget"
+* Na Aba "Geral", preencha o campo de "Título"
+* Na Aba "Display", no campo de "Template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
+* Na Aba "Filter", no campo de "Post Types", selecione "news" e salve
 
 ![widget ultimate posts](http://wiki.bireme.org/en/img_auth.php/7/77/Widget_Ultimate_posts.PNG)
 
@@ -127,7 +126,7 @@ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "ap
 *** 
 #### Archives Calendar
 
-Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Aparencia-->widgets-->Archives Calendar" selecione "Coluna 2" e "Adicionar widget"
+Para que o widget "Archives Calendar" apareça em seu site, no menu lateral, vá para "Aparência-->Widgets-->Archives Calendar" selecione "Coluna 2" e "Adicionar widget"
 * Deixe selecionado na Seção "Post type" apenas "news" e salve
 
 ![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
@@ -143,33 +142,33 @@ Para que o Archives Calendar apareça em seu site, No menu lateral, vá para "Ap
 
 #### Últimos comentários
 
-Para que o "Comentários" apareça em seu site, no menu lateral, navegue em  "aparencia-->widgets-->comentários" selecione "Coluna 2" e "Adicionar widget"
+Para que o widget "Comentários" apareça em seu site, no menu lateral, navegue em  "Aparência-->Widgets-->Comentários" selecione "Coluna 2" e "Adicionar widget"
 * Preencha o campo de "Título" e "o número de comentários" que irão ser exibido e salve
 
 ![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
 
 #### List Custom Taxonomy para fontes
 
-Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->list Custom Taxonomy" selecione "Coluna 2" e "Adicionar widget"
-* Preencha o título - Exemplo "Fontes"
-* Selecione a taxonomia como "news-source" e Salve
+Para que o widget "Listen Custom Taxonomy"  apareça em seu site, no menu lateral navegue em "Aparencia-->Widgets-->List Custom Taxonomy" selecione "Coluna 2" e "Adicionar widget"
+* Preencha o campo de Título - Exemplo "Fontes"
+* Selecione o campo de taxonomia com "news-source" e salve
 
 ![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/0/0f/Widget-listtaxonomy_ta.PNG)
 
 
 #### List Custom Taxonomy para Categorias
 
-* Para que "Listen Custom Taxonomy" apareça em seu site, no menu lateral navegue em "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
-* Preencha o título - Exemplo "Categorias"
-* Selecione a taxonomia como "category" e Salve
+* Para que widget "Listen Custom Taxonomy" apareça em seu site, no menu lateral navegue em "Aparencia-->Widgets-->Listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
+* Preencha o título como exemplo complete com "Categorias"
+* Selecione a taxonomia como "category" e salve
 
 ![Taxonomia de categorias](http://wiki.bireme.org/en/img_auth.php/4/4f/Widget_taxonomy_categorias.PNG)
 
 #### List Custom Taxonomy para Tags
 
-* Para que o "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
-* Preencha o título - Exemplo "Post_Tags"
-* Selecione a taxonomia como "post_tag" e Salve
+* Para que o widget "Listen Custom Taxonomy" apareça em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
+* Preencha o título como Exemplo "Post_Tags"
+* Selecione a taxonomia como "post_tag" e salve
 
 ![Listen Custom Tags](http://wiki.bireme.org/en/img_auth.php/9/90/Listencustomtag.PNG)
 
@@ -185,11 +184,11 @@ Veja as configurações dos widgets da coluna 2
 
 ![Adicionar noticias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
-* Preencha o "Título" da Notícia
-* Selecione se é uma "Noticia Original ou um Clip de Noticias"
+* Preencha o campo "Título" da Notícia
+* Selecione se é uma "Noticia Original"  ou um "Clip de Noticias"
 * Abaixo dessa opção, preencha com a noticia que você quer publicar 
 * Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
-* Selecione ou adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
+* Selecione ou adicione no campo de "Categorias" de acordo com o assunto ou caracteristica da notícia
 * No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
 * Se quiser já publicar, clique em publicar ou salve como rascunho
 
@@ -204,15 +203,15 @@ Veja as configurações dos widgets da coluna 2
 ![Formulário de fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 
 * Depois No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
-* Preencha o "Título" do clipping
-* Seleciona se é uma "Noticia Original ou um Clip de Noticias"
+* Preencha o campo "Título" do clipping
+* Selecione se é uma "Noticia Original ou um Clip de Noticias"
 * Selecione a "Fonte da Noticia" preenchido anteriormente.
-* Preencha a "URL da Fonte"
-* Preencha o "Autor" da Noticia
-* Preencha a "Data da Publicação" da notícia na Fonte
+* Preencha o campo de a "URL da Fonte"
+* Preencha o campo de  "Autor" da Noticia
+* Preencha o campo de  "Data da Publicação" da notícia na Fonte
 * Cole ou copie a noticia no campo abaixo
 * Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
-* Selecione  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
+* Selecione ou  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
 * No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
 * Se quiser já publicar, clique em publicar ou salve como rascunho
 
