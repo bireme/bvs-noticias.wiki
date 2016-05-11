@@ -163,6 +163,7 @@ Para que o "Listen Custom Taxonomy"  apareça em seu site, no menu lateral, vá 
 * Preencha o título - Exemplo "Post_Tags"
 * Selecione a taxonomia como "post_tag" e Salve
 
+![Listen Custom Tags](http://wiki.bireme.org/en/img_auth.php/9/90/Listencustomtag.PNG)
 
 ### Nivel 2 (Widgets que aparecerão em segundo nível)
 
