@@ -1,6 +1,8 @@
-# Como ajustar o site para utilização do Plugin de noticias [Perfil administrador]
+# Como ajustar o site para utilização do Plugin de noticias
 
 Depois de instalação e ativação dos plugins é necessário fazer ajustes iniciais
+
+*** Essas atividades devem ser feitas pelo administrador do WordPress ***
 
 Voce pode utilizar o plugin de noticias no site Principal ou em um subsite.
 
