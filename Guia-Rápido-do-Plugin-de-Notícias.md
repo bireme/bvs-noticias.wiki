@@ -175,7 +175,7 @@ Veja as configurações dos widgets da coluna 2
 ## Notícias
 * No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
 
-![Adicionar noticias] (http://wiki.bireme.org/en/index.php/File:Addnoticias.PNG)
+![Adicionar noticias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
 * Preencha o "Título" da Notícia
 * Seleciona se é uma "Noticia Original ou um Clip de Noticias"
