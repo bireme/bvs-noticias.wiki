@@ -98,6 +98,8 @@ Após essas configurações iniciais siga as instruções abaixo:
 
 * Para que o widget de Pesquisa apareça em seu site, vá o menu lateral e em "aparencia-->widgets-->pesquisa -->" Escolha "Área Auxiliar de Topo" e "Adicionar widget"
 
+![widget pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
+
 ### Coluna 1
 Para coluna 1 recomendamos:
 
