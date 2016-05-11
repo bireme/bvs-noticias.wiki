@@ -112,6 +112,9 @@ Para que o ultimate posts apareça em seu site, vá para o menu lateral e em "ap
 * Na Aba "Display", no campo de "template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
 * Na Aba "Filter", no campo de Post Types, selecione "news" e salve
 
+![widget ultimate posts](http://wiki.bireme.org/en/img_auth.php/7/77/Widget_Ultimate_posts.PNG)
+
+
 ### Coluna 2
 *** 
 #### Archives Calendar
