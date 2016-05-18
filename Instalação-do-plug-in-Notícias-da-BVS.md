@@ -36,7 +36,6 @@
       _git clone git://github.com/bireme/bvs-noticias.git bvs-noticias_
                   
 
-
 ### Via repositório SVN
 
 **NOTA: é necessário ter o software SVN (Tortoise sob Windows) instalado.** 
@@ -94,9 +93,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/cite.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/cite/trunk/
 
 ### Contextual Related Posts
 
@@ -106,9 +105,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/contextual-related-posts.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/contextual-related-posts/trunk/
 
 
 ### Better Font Awesome
@@ -119,9 +118,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/better-font-awesome.1.5.0.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/better-font-awesome/trunk/
 
 ### List Custom Taxonomy Widget
 
@@ -131,9 +130,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/list-custom-taxonomy-widget.4.1.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/ist-custom-taxonomy-widget/trunk/
 
 ### Meta Slider
 
@@ -143,9 +142,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/ml-slider.3.3.7.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/ml-slider/trunk/
 
 
 ### WP-PageNavi
@@ -156,7 +155,7 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/wp-pagenavi.2.90.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/wp-pagenavi/trunk/
 
