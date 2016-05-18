@@ -5,5 +5,4 @@
 * Onde baixar:
 
   ZIP: http://github.com/bireme/bvs-site-wp-plugin/
-
   GIT: http://github.com/bireme/bvs-site-wp-plugin.git
