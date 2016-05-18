@@ -1,4 +1,4 @@
-# Instalação dos Plugins Notícias da BVS para Wordpress = 
+# Instalação dos Plugins Notícias da BVS para Wordpress
 
 * Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
 
@@ -30,4 +30,5 @@
    ex.:
 
       cd /sua-instância/htdocs/wp-content/plugins
-      git clone git://github.com/bireme/bvs-site-wp-plugin.git bvs-site
+      git clone git://github.com/bireme/bvs-noticias.git bvs-noticias
+                  
