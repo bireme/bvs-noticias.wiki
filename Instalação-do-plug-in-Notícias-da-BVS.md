@@ -80,11 +80,23 @@
 
   _Archives widget that makes your monthly/daily archives look like a calendar on the sidebar_
 
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+
 ### Cite
 
 * https://wordpress.org/plugins/cite/
 
   _Help readers know how to cite your article correctly_
+
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
 
 ### Contextual Related Posts
 
@@ -92,11 +104,24 @@
 
   _Display related posts on your WordPress blog and feed. Supports thumbnails, shortcodes, widgets and custom post types_
 
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+
+
 ### Better Font Awesome
 
 * https://wordpress.org/plugins/better-font-awesome/
 
   _The Better Font Awesome plugin for WordPress. Shortcodes, HTML, TinyMCE, various Font Awesome versions, backwards compatibility, CDN speeds, and more_
+
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
 
 ### List Custom Taxonomy Widget
 
@@ -104,14 +129,34 @@
 
   _Widget that displays category listings for custom post types (custom taxonomies)_ 
 
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+
 ### Meta Slider
 
 * https://br.wordpress.org/plugins/ml-slider/
 
   _Easy to use WordPress slider plugin. Create SEO optimised responsive slideshows with Nivo Slider, Flex Slider, Coin Slider and Responsive Slides_
 
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+
+
 ### WP-PageNavi
 
 * https://br.wordpress.org/plugins/wp-pagenavi/
 
   _Adiciona uma interface de navegação de páginas mais avançada_
+
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+
