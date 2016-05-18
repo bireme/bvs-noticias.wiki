@@ -82,9 +82,9 @@
 
 * Onde baixar: 
 
-  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+  **ZIP:** https://downloads.wordpress.org/plugin/archives-calendar-widget.1.0.5.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/archives-calendar-widget/
 
 ### Cite
 
