@@ -20,5 +20,3 @@
 
   Criar o diretório languages abaixo de wp-content;
      ex.: mkdir htdocs/wp-content/languages/
-
-  Copiar ou transferir os arquivos de idiomas que se deseja utilizar para o diretório '''wp-content/languages''' da instância WordPress.
