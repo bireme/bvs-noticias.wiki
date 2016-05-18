@@ -49,7 +49,14 @@
 
 ## Plugins Principais 
 * https://github.com/bireme/bvs-noticias
-* https://br.wordpress.org/plugins/ultimate-posts-widget/ : The ultimate widget for displaying posts, custom post types or sticky posts with an array of options.
+* Onde baixar: 
+  **ZIP:** https://github.com/bireme/bvs-noticias/archive/master.zip
+
+  **GIT:** https://github.com/bireme/bvs-noticias.git
+
+* https://br.wordpress.org/plugins/ultimate-posts-widget/
+
+ _The ultimate widget for displaying posts, custom post types or sticky posts with an array of options_
 
 ## Plugins Recomendados
 * https://br.wordpress.org/plugins/archives-calendar-widget/
