@@ -72,29 +72,43 @@
   **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
 
 ## Plugins Recomendados
+
+### Archives Calendar Widget
 * https://br.wordpress.org/plugins/archives-calendar-widget/
 
   _Archives widget that makes your monthly/daily archives look like a calendar on the sidebar_
+
+### Cite
 
 * https://wordpress.org/plugins/cite/
 
   _Help readers know how to cite your article correctly_
 
+### Contextual Related Posts
+
 * https://wordpress.org/plugins/contextual-related-posts/
 
   _Display related posts on your WordPress blog and feed. Supports thumbnails, shortcodes, widgets and custom post types_
+
+### Better Font Awesome
 
 * https://wordpress.org/plugins/better-font-awesome/
 
   _The Better Font Awesome plugin for WordPress. Shortcodes, HTML, TinyMCE, various Font Awesome versions, backwards compatibility, CDN speeds, and more_
 
+### List Custom Taxonomy Widget
+
 * https://br.wordpress.org/plugins/list-custom-taxonomy-widget/
 
   _Widget that displays category listings for custom post types (custom taxonomies)_ 
 
+### Meta Slider
+
 * https://br.wordpress.org/plugins/ml-slider/
 
   _Easy to use WordPress slider plugin. Create SEO optimised responsive slideshows with Nivo Slider, Flex Slider, Coin Slider and Responsive Slides_
+
+### WP-PageNavi
 
 * https://br.wordpress.org/plugins/wp-pagenavi/
 
