@@ -4,9 +4,9 @@
 
 * Onde baixar:
 
-  ZIP: http://github.com/bireme/bvs-site-wp-plugin/
+  ZIP: _http://github.com/bireme/bvs-site-wp-plugin/_
 
-  GIT: http://github.com/bireme/bvs-site-wp-plugin.git
+  GIT: _http://github.com/bireme/bvs-site-wp-plugin.git_
 
 ## Instruções para instalação 
 
@@ -19,17 +19,17 @@
 * Para adicionar os arquivos de tradução do WordPress Admin
 
   Criar o diretório languages abaixo de wp-content;
-     ex.: mkdir htdocs/wp-content/languages/
+     ex.: _mkdir htdocs/wp-content/languages/_
 
 ### Via repositório GIT
 
-*** NOTA: é necessário ter o software cliente do GIT instalado ***
+**NOTA: é necessário ter o software cliente do GIT instalado**
 
 * Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***bvs-noticias***:
   
    ex.:
 
-      cd /sua-instância/htdocs/wp-content/plugins
+      _cd /sua-instância/htdocs/wp-content/plugins_
 
-      git clone git://github.com/bireme/bvs-noticias.git bvs-noticias
+      _git clone git://github.com/bireme/bvs-noticias.git bvs-noticias_
                   
