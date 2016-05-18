@@ -30,5 +30,6 @@
    ex.:
 
       cd /sua-instância/htdocs/wp-content/plugins
+
       git clone git://github.com/bireme/bvs-noticias.git bvs-noticias
                   
