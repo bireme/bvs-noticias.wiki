@@ -7,7 +7,7 @@ Voce pode utilizar o plugin de noticias no site principal ou em um subsite.
 ***
 
 ## Habilitar o tema BVS News
-* Na área de  "Administração da Rede", habilite o tema que você irá usar, no caso BVS News e BVS 2012
+* Na área de  "Administração da Rede", habilite o tema que você irá usar, no caso BVS News
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
 
