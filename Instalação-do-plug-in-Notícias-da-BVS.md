@@ -20,3 +20,14 @@
 
   Criar o diretório languages abaixo de wp-content;
      ex.: mkdir htdocs/wp-content/languages/
+
+### Via repositório GIT
+
+*** NOTA: é necessário ter o software cliente do GIT instalado ***
+
+* Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***bvs-noticias***:
+  
+   ex.:
+
+      cd /sua-instância/htdocs/wp-content/plugins
+      git clone git://github.com/bireme/bvs-site-wp-plugin.git bvs-site
