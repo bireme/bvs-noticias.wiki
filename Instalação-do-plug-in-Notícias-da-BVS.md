@@ -44,9 +44,12 @@
 
    _cd /sua-instância/htdocs/wp-content/plugins_
 
-   _sudo svn co http://plugins.svn.wordpress.org//archives-calendar-widget/trunk archives-calendar-widget_
+   _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
 
 
+## Plugins Principais 
+* https://github.com/bireme/bvs-noticias
+* https://br.wordpress.org/plugins/ultimate-posts-widget/ : The ultimate widget for displaying posts, custom post types or sticky posts with an array of options.
 
 ## Plugins Recomendados
 * https://br.wordpress.org/plugins/archives-calendar-widget/
