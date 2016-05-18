@@ -49,6 +49,8 @@
 
 ## Plugins Principais 
 
+### **BVS Notícias**
+
 * https://github.com/bireme/bvs-noticias
 
 * Onde baixar: 
@@ -57,9 +59,17 @@
 
   **GIT:** https://github.com/bireme/bvs-noticias.git
 
+### **Ultimate Posts Widget **
+
 * https://br.wordpress.org/plugins/ultimate-posts-widget/
 
  _The ultimate widget for displaying posts, custom post types or sticky posts with an array of options_
+
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/ultimate-posts-widget.2.0.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
 
 ## Plugins Recomendados
 * https://br.wordpress.org/plugins/archives-calendar-widget/
