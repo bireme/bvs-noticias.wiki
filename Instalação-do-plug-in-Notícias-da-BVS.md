@@ -49,7 +49,7 @@
 
 ## Plugins Principais 
 
-### **BVS Notícias**
+### BVS Notícias
 
 * https://github.com/bireme/bvs-noticias
 
@@ -59,7 +59,7 @@
 
   **GIT:** https://github.com/bireme/bvs-noticias.git
 
-### **Ultimate Posts Widget **
+### Ultimate Posts Widget
 
 * https://br.wordpress.org/plugins/ultimate-posts-widget/
 
