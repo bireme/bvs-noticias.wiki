@@ -84,7 +84,7 @@
 
   **ZIP:** https://downloads.wordpress.org/plugin/archives-calendar-widget.1.0.5.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/archives-calendar-widget/
+  **SVN:** http://plugins.svn.wordpress.org/archives-calendar-widget/trunk/
 
 ### Cite
 
