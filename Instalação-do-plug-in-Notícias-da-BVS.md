@@ -48,8 +48,11 @@
 
 
 ## Plugins Principais 
+
 * https://github.com/bireme/bvs-noticias
+
 * Onde baixar: 
+
   **ZIP:** https://github.com/bireme/bvs-noticias/archive/master.zip
 
   **GIT:** https://github.com/bireme/bvs-noticias.git
