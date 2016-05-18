@@ -44,6 +44,6 @@
 
    _cd /sua-instância/htdocs/wp-content/plugins_
 
-   _sudo svn co http://plugins.svn.wordpress.org//archives-calendar-widget/trunk /archives-calendar-widget_
+   _sudo svn co http://plugins.svn.wordpress.org//archives-calendar-widget/trunk archives-calendar-widget_
 
 
