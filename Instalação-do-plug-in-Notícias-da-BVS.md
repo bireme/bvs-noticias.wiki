@@ -33,3 +33,17 @@
 
       _git clone git://github.com/bireme/bvs-noticias.git bvs-noticias_
                   
+
+
+### Via repositório SVN
+
+**NOTA: é necessário ter o software SVN (Tortoise sob Windows) instalado.** 
+
+* Clonar o repositório abaixo do diretório '''plugins''' utilizando o nome '''archives-calendar-widget''';
+  ex.:
+
+   _cd /sua-instância/htdocs/wp-content/plugins_
+
+   _sudo svn co http://plugins.svn.wordpress.org//archives-calendar-widget/trunk /archives-calendar-widget_
+
+
