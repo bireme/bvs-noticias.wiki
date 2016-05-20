@@ -172,7 +172,7 @@ Para que o widget **List Custom Taxonomy** seja exibido em seu site, vá para o 
 
 ### Nivel 2 (Widgets exibidos em segundo nível)
 
-Nesse caso, foram replicados os mesmos widgets que serão exibidos na **Coluna 2**
+Nesse caso, foram replicados os mesmos widgets exibidos na **Coluna 2**
 
 * Veja as configurações dos widgets no tópico **Coluna 2**
 
@@ -182,36 +182,36 @@ Nesse caso, foram replicados os mesmos widgets que serão exibidos na **Coluna 2
 
 ![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
-* Preencha o campo **Título** da notícia
-* Selecione se é uma "Noticia Original"  ou um "Clip de Noticias"
-* Abaixo dessa opção, preencha com a noticia que você quer publicar 
-* Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
-* Selecione ou adicione no campo de "Categorias" de acordo com o assunto ou caracteristica da notícia
-* No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
-* Se quiser já publicar, clique em publicar ou salve como rascunho
+* Preencha o campo **Título**
+* Selecione se é uma **Notícia Original** ou um **Clipping de Notícias**
+* Abaixo dessa opção, preencha com a notícia que você deseja publicar 
+* Preencha o campo **Resumo**, caso queira descrever um resumo da notícia
+* Selecione ou adicione na caixa **Categorias** termos relativos ao assunto ou característica da notícia
+* Na caixa **Tags**, preencha com os palavras-chave da notícia que você está publicando separadas por vírgulas
+* Se quiser publicar, clique em **Publicar** ou, se for o caso, salve como **Rascunho**
 
-![Formulário de noticias](http://wiki.bireme.org/en/img_auth.php/0/07/Publicarnoticias.PNG)
+![Formulário de Notícias](http://wiki.bireme.org/en/img_auth.php/0/07/Publicarnoticias.PNG)
 
 ----
 ## Clipping de Notícias
 
-* Para o Clipping de noticias é importante que antes você cadastre as fontes das noticias. 
-** No menu lateral --> Noticias --> Fontes e Preencha os campos de "Nome" e "Slug" e "Adicione Nova Fonte"
+* Para o **Clipping de Notícias**, é importante que antes você cadastre as fontes das notícias. 
+** No menu lateral, navegue em `Noticias > Fontes`, preencha os campos **Nome** e **Slug** e, por fim, clique em **Adicione Nova Fonte**
 
-![Formulário de fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
+![Formulário de Fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 
-* Depois no menu lateral, selecione "Notícias"-->"Adicionar Notícias"
-* Preencha o campo "Título" do clipping
-* Selecione se é uma "Noticia Original ou um Clip de Noticias"
-* Selecione a "Fonte da Noticia" preenchido anteriormente.
-* Preencha o campo de a "URL da Fonte"
-* Preencha o campo de  "Autor" da Noticia
-* Preencha o campo de  "Data da Publicação" da notícia na Fonte
-* Preencha a noticia no campo abaixo
-* Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
-* Selecione ou  adicione "Categorias" de acordo com o assunto ou caracteristica da notícia
-* No campo "tags" preencha com os detalhes da notícia que você está publicando separadas pos virgulas
-* Se quiser já publicar, clique em publicar ou salve como rascunho
+* Após isso, no menu lateral, selecione `Notícias > Adicionar Notícias`
+* Preencha o campo **Título**
+* Selecione se é uma **Noticia Original** ou um **Clipping de Notícias**
+* Selecione a **Fonte da Notícia**
+* Preencha o campo **URL da Fonte**
+* Preencha o campo **Autor**
+* Preencha o campo **Data de Publicação**
+* Adicione o conteúdo da notícia
+* Preencha o campo **Resumo**, caso queira descrever um resumo da notícia
+* Selecione ou adicione na caixa **Categorias** termos relativos ao assunto ou característica da notícia
+* Na caixa **Tags**, preencha com os palavras-chave da notícia que você está publicando separadas por vírgulas
+* Se quiser publicar, clique em **Publicar** ou, se for o caso, salve como **Rascunho**
 
 ![Formulário do Clipping](http://wiki.bireme.org/en/img_auth.php/0/09/Formclipping.png)
 
