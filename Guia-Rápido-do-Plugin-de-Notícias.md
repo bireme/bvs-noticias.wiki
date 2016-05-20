@@ -19,7 +19,7 @@ Você pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 ## Estruturar o layout do Site
 
-No menu lateral, navegue em **Aparência > Opções do Tema** e acesse a aba **Disposição**.
+No menu lateral, navegue em `Aparência > Opções do Tema` e acesse a aba **Disposição**.
 
 ![Opções do Tema](http://wiki.bireme.org/pt/img_auth.php/1/16/Opcoesdotema.PNG)
 
@@ -44,7 +44,7 @@ Para adicionar logo e o banner, recomenda-se:
 
 ![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
 
-* Depois vá para o menu lateral, navegue em **Aparência > Widgets**
+* Depois vá para o menu lateral, navegue em `Aparência > Widgets`
 
 ![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
 
@@ -75,14 +75,14 @@ Nessa área sugerimos os seguintes widgets:
 Ao criar um menu, existem várias opções para utilizar como itens do mesmo, tais como Páginas, Posts, Categorias, etc. No exemplo, vamos criar um menu com um link e uma página.
 
 * No caso de página, é necessário criar a página antes.
-   Para criar páginas, utilize o menu lateral do seu site e navegue em  **Páginas > Adicionar Nova**. Preencha o título e o seu conteúdo. Apos isso, é só publicar.
-* Para criar o menu, vá para o menu lateral navegue em **Aparência > Menu** e, em **Nome do Menu**, digite um nome para identificação do menu.
+   Para criar páginas, utilize o menu lateral do seu site e navegue em  `Páginas > Adicionar Nova`. Preencha o título e o seu conteúdo. Apos isso, é só publicar.
+* Para criar o menu, vá para o menu lateral navegue em `Aparência > Menu` e, em **Nome do Menu**, digite um nome para identificação do menu.
 ** Exemplo: Digite **top-menu** e depois clique em **Criar Menu**.
 * Na estrutura do menu, remova ou adicione o itens que você deseja que sejam exibidos no menu. Em seguida, salve as alterações.
 
 ![Menu do WP](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
 
-* Volte para o menu lateral, navegue em **Aparência > Widgets** e, em **Widgets Disponíveis**, selecione **Menu Personalizado** e adicione esse widget em **Área Auxiliar no Topo**
+* Volte para o menu lateral, navegue em `Aparência > Widgets` e, em **Widgets Disponíveis**, selecione **Menu Personalizado** e adicione esse widget em **Área Auxiliar no Topo**
 * No widget **Menu Personalizado**, preencha o campo **Título**, selecione o menu que será publicado no site e clique em **Salvar**.
 
 ![Widget de menu personalizado](http://wiki.bireme.org/en/img_auth.php/a/a4/Widget-menu-personalizado.PNG)
@@ -99,14 +99,14 @@ No menu lateral, selecione **Meta Slider**
 ![Plugin Meta Slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
 
 Após essas configurações iniciais, siga as instruções abaixo:
-* Para que o widget **Meta Slider** seja exibido em seu site, vá para o menu lateral e navegue em **Aparência > Widgets**, selecione o widget **Meta Slider**, posicione o mesmo em **Área Auxiliar no Topo** e clique **Adicionar Widget**.
+* Para que o widget **Meta Slider** seja exibido em seu site, vá para o menu lateral e navegue em `Aparência > Widgets`, selecione o widget **Meta Slider**, posicione o mesmo em **Área Auxiliar no Topo** e clique **Adicionar Widget**.
 * Para configurar o widget, vá para **Área Auxiliar no Topo**,clique em **Meta Slider** e selecione a apresentação desejada
 
 ![Widget Meta slider](http://wiki.bireme.org/en/img_auth.php/e/ea/Widget_meta_slider.PNG)
 
 #### Pesquisar
 
-* Para que o widget de Pesquisa seja exibido em seu site, vá para o menu lateral e navegue em **Aparência > Widgets**, selecione o widget **Pesquisar**, posicione o mesmo em **Área Auxiliar no Topo** e clique em **Adicionar Widget**
+* Para que o widget de Pesquisa seja exibido em seu site, vá para o menu lateral e navegue em `Aparência > Widgets`, selecione o widget **Pesquisar**, posicione o mesmo em **Área Auxiliar no Topo** e clique em **Adicionar Widget**
 
 ![Widget Pesquisar](http://wiki.bireme.org/en/img_auth.php/0/0d/Widget_pesquisar_WP.PNG)
 
@@ -114,12 +114,12 @@ Após essas configurações iniciais, siga as instruções abaixo:
 ***
 #### Ultimate Posts Widget
 
-Para que o widget Ultimate Posts Widget seja exibido em seu site, vá para o menu lateral e navegue em  "Aparencia-->Widgets--> Ultimate Posts --> " selecione "Coluna 1" e "Adicionar widget"
-* Na Aba "Geral", preencha o campo de "Título"
-* Na Aba "Display", no campo de "Template" selecione "Custom"e  em "Custom Template Name" preencha com "new-clipping"
-* Na Aba "Filter", no campo de "Post Types", selecione "news" e salve
+Para que o widget Ultimate Posts Widget seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
+* Na Aba **Geral**, preencha o campo **Título**
+* Na Aba **Display**, no campo de **Template**, selecione **Custom** e, em **Custom Template Name**, preencha com **new-clipping**
+* Na Aba **Filter**, no campo **Post Types**, selecione **news** e salve as alterações
 
-![widget ultimate posts](http://wiki.bireme.org/en/img_auth.php/7/77/Widget_Ultimate_posts.PNG)
+![Widget Ultimate Posts](http://wiki.bireme.org/en/img_auth.php/7/77/Widget_Ultimate_posts.PNG)
 
 
 ### Coluna 2
