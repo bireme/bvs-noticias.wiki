@@ -13,7 +13,7 @@ Você pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
 
-* Depois, no site onde serão publicadas as notícias, ative o tema. No menu lateral, navegue em _Aparência > Temas_ e ative o tema **BVS News**
+* Depois, no site onde serão publicadas as notícias, ative o tema. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS News**
 
 ***
 
