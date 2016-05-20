@@ -114,7 +114,7 @@ Após essas configurações iniciais, siga as instruções abaixo:
 ***
 #### Ultimate Posts Widget
 
-Para que o widget Ultimate Posts Widget seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
+Para que o widget **Ultimate Posts** seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
 * Na Aba **Geral**, preencha o campo **Título**
 * Na Aba **Display**, no campo de **Template**, selecione **Custom** e, em **Custom Template Name**, preencha com **new-clipping**
 * Na Aba **Filter**, no campo **Post Types**, selecione **news** e salve as alterações
@@ -126,14 +126,14 @@ Para que o widget Ultimate Posts Widget seja exibido em seu site, vá para o men
 *** 
 #### Archives Calendar
 
-Para que o widget "Archives Calendar" seja exibido em seu site, no menu lateral navegue em "Aparência-->Widgets-->Archives Calendar" selecione "Coluna 2" e "Adicionar widget"
-* Deixe selecionado na Seção "Post type" apenas "news" e salve
+Para que o widget **Archives Calendar** seja exibido em seu site, no menu lateral navegue em `Aparência > Widgets`, selecione o widget **Archives Calendar**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
+* Na Seção **Post Type**, deixe selecionado apenas o valor **news** e salve as alterações
 
-![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
+![Widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/2/23/Widget_archives_calendar-full.PNG)
 
 
-#### tweets
-* '''Avaliar um plugin para substituir o widget de texto'''
+#### Tweets
+* '''Avaliar um plugin para substituir o widget de texto usado atualmente'''
 
 * Ou adicione um widget de texto com o seguinte código
 
