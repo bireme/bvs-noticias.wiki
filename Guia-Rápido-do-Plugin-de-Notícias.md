@@ -1,86 +1,88 @@
-# Como ajustar o site para utilização do Plugin de noticias
+# Como ajustar o site para utilização do Plugin BVS Notícias
 
-Depois de instalação e ativação dos plugins é necessário fazer ajustes iniciais. **Essas atividades devem ser feitas pelo administrador do WordPress**
+Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
+**OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
-Voce pode utilizar o plugin de noticias no site principal ou em um subsite.
+Você pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 ***
 
 ## Habilitar o tema BVS News
-* Na área de  "Administração da Rede", habilite o tema que você irá usar, no caso BVS News
+* No menu "Administração da Rede", habilite o tema que você irá usar (no caso, BVS News)
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
 
-* Depois área do site onde serão publicadas as notícias ative o tema. No menu lateral navegue em "Aparência --> Temas -->"  e ative "BVS news"
+* Depois, no site onde serão publicadas as notícias, ative o tema. No menu lateral, navegue em "Aparência > Temas" e ative o tema "BVS News"
 
 ***
 
 ## Estruturar o layout do Site
 
-No Menu Lateral navegue em ""Aparência --> Opções do tema --> Disposição"
+No menu lateral, navegue em "Aparência > Opções do tema > Disposição"
 
-![Opçoes do tema](http://wiki.bireme.org/pt/img_auth.php/1/16/Opcoesdotema.PNG)
+![Opções do tema](http://wiki.bireme.org/pt/img_auth.php/1/16/Opcoesdotema.PNG)
 
 * Recomendamos configurar com  2 colunas
-  - Observação: No preenchimento da largura das colunas é importante digitar % ou px
+  - **NOTA:** No preenchimento da largura das colunas é importante digitar **%** ou **px**
   - Exemplo: 
-  * largura da coluna 1 = 69%
+  * Largura da coluna 1 = 69%
   * Largura da coluna 2 = 27%
 
 * Habilite também as áreas auxiliares
 
-![Formulario de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
+![Formulário de opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
 
-Você ainda pode definir as cores das colunas na aba de "Cores"
+Você ainda pode definir as cores das colunas na aba de **Cores**
 
 ** Opção não está funcionando [Chamado ocomon 3834] **
 
-## Configurar o Logo e Banner
+## Configurar Logo e Banner
 
-Para adicionar o logo e o banner é recomendado: 
-* Subir a imagem em "Midia"
+Para adicionar logo e o banner, recomenda-se: 
+* Subir a imagem no menu **Midia**
 
 ![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
 
-* Depois vá para o menu lateral, navegue em  "Aparência --> Widgets"
+* Depois vá para o menu lateral, navegue em "Aparência > Widgets"
 
 ![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
 
-* Adicione um widget de texto para Área de "Logo" e "Banner" e crie código html e classe de CSS 
+* Adicione um widget de texto na área **Logo e Banner** e crie um código HTML
 
 ![](http://wiki.bireme.org/pt/img_auth.php/3/3d/Widgetdetexto.PNG)
 
- Exemplo para colocar no widget de texto: 
+ Exemplo de código HTML para colocar no widget de texto: 
 
-  ` <div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
+  `<div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
 
-  ` <div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
+  `<div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
 
-![widgetdetexto](http://wiki.bireme.org/pt/img_auth.php/7/72/Logo-banner.PNG)
+![Widget de texto](http://wiki.bireme.org/pt/img_auth.php/7/72/Logo-banner.PNG)
 
-*** Pendencia: Desenvolver uma classe de css padrão para e exibiçao do Logo ou Banner e exemplo de como deve ser o código html ***
+*** Pendência: Desenvolver uma classe CSS padrão para e exibição do logo ou banner e exemplo do modelo do código HTML ***
 
 * Ou utilizar um plugin específico
 
 ## Como ajustar os widgets na aparência da página [Recomendações]
 *** 
-### Área Auxiliar de topo
+### Área Auxiliar de Topo
 
 Nessa área sugerimos os seguintes widgets:
 
-#### Menu personalizado
+#### Menu Personalizado
 
-Para criar um menu existem várias opções para utilizar no menu, tais como Páginas, Posts. Categorias e etc  No exemplo vamos criar um menu com um link e uma página.
+Ao criar um menu, existem várias opções para utilizar como itens do mesmo, tais como Páginas, Posts, Categorias, etc. No exemplo, vamos criar um menu com um link e uma página.
 
-* No caso de página é necessário criar a página antes. 
-   Para criar página utilize o menu lateral do seu site e navegue em  "Páginas --> Adicionar Nova".  Preencha o título e o seu conteúdo e publique.
-* Para criar o menu, vá para o menu lateral navegue em "Aparência-->Menu--> e em "Nome do Menu", complete "o nome do menu": exemplo "top-menu" --> " Criar e [ENTER]".
-* Na estrutura do menu, remova ou adicione o itens que você quer que seja exibido no menu. Salve as alterações
+* No caso de página, é necessário criar a página antes.
+   Para criar páginas, utilize o menu lateral do seu site e navegue em  "Páginas > Adicionar Nova". Preencha o título e o seu conteúdo. Apos isso, é só publicar.
+* Para criar o menu, vá para o menu lateral navegue em "Aparência > Menu" e, em **Nome do Menu**, digite um nome para identificação do menu.
+** Exemplo: Digite **top-menu** e depois clique em **Criar Menu**.
+* Na estrutura do menu, remova ou adicione o itens que você deseja que sejam exibidos no menu. Em seguida, salve as alterações.
 
-![Menu do wp](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
+![Menu do WP](http://wiki.bireme.org/en/img_auth.php/1/16/Menu-wp-mori.PNG)
 
-* Volte para o menu lateral e em  "Aparência --> Widgets -->"e em "Widgets Disponíveis", selecione "Menu Personalizado" e adicione em "Ärea Auxiliar de Topo"
-* No widget "Menu Personalizado", preencha o campo de "Título" e selecione o menu que você quer que seja publicado e Salve.
+* Volte para o menu lateral, navegue em "Aparência > Widgets" e, em **Widgets Disponíveis**, selecione **Menu Personalizado** e adicione esse widget em **Área Auxiliar de Topo**
+* No widget **Menu Personalizado**, preencha o campo **Título**, selecione o menu que será publicado no site e clique em **Salvar**.
 
 ![Widget de menu personalizado](http://wiki.bireme.org/en/img_auth.php/a/a4/Widget-menu-personalizado.PNG)
 
