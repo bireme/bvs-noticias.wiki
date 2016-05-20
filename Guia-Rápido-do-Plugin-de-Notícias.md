@@ -137,54 +137,52 @@ Para que o widget **Archives Calendar** seja exibido em seu site, no menu latera
 
 * Ou adicione um widget de texto com o seguinte código
 
-'<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
-<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>'
+`<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>`
 
-#### Últimos comentários
+#### Últimos Comentários
 
-Para que o widget "Comentários" seja exibido em seu site, no menu lateral navegue em  "Aparência-->Widgets-->Comentários" selecione "Coluna 2" e "Adicionar widget"
-* Preencha o campo de "Título" e "o número de comentários" que irão ser exibido e salve
+Para que o widget **Comentários** seja exibido em seu site, vá parta o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Comentários**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
+* Preencha o campo **Título**, defina o número de comentários que irão ser exibidos e salve as alterações
 
-![widget ultimos comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
+![Widget Últimos Comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
 
-#### List Custom Taxonomy para fontes
+#### List Custom Taxonomy (para Fontes)
 
-Para que o widget "Listen Custom Taxonomy"  seja exibido em seu site, no menu lateral navegue em "Aparencia-->Widgets-->List Custom Taxonomy" selecione "Coluna 2" e "Adicionar widget"
-* Preencha o campo de Título - Exemplo "Fontes"
-* Selecione o campo de taxonomia com "news-source" e salve
+Para que o widget **List Custom Taxonomy** seja exibido em seu site, vá para o menu lateral e navegue em `Aparência > Widgets`, selecione o widget **List Custom Taxonomy**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
+* Preencha o campo **Título** (ex. "Fontes")
+* No campo **Taxonomia**, selecione o valor **news-source** e salve as alterações
 
-![widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/0/0f/Widget-listtaxonomy_ta.PNG)
+![Widget Archives Calendar](http://wiki.bireme.org/en/img_auth.php/0/0f/Widget-listtaxonomy_ta.PNG)
 
 
-#### List Custom Taxonomy para Categorias
+#### List Custom Taxonomy (para Categorias)
 
-* Para que widget "Listen Custom Taxonomy" seja exibido em seu site, no menu lateral navegue em "Aparencia-->Widgets-->Listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
-* Preencha o título como por exemplo  "Categorias"
-* Selecione a taxonomia como "category" e salve
+* Seguir as mesmas etapas do tópico **List Custom Taxonomy (para Fontes)**
+* No campo **Taxonomia**, selecione o valor **category** e salve as alterações
 
-![Taxonomia de categorias](http://wiki.bireme.org/en/img_auth.php/4/4f/Widget_taxonomy_categorias.PNG)
+![Taxonomia de Categorias](http://wiki.bireme.org/en/img_auth.php/4/4f/Widget_taxonomy_categorias.PNG)
 
-#### List Custom Taxonomy para Tags
+#### List Custom Taxonomy (para Tags)
 
-* Para que o widget "Listen Custom Taxonomy" seja exibido em seu site, no menu lateral, vá para "Aparencia-->widgets-->listen Custom Taxonomy", selecione "Coluna 2" e "Adicionar widget"
-* Preencha o título como Exemplo "Post_Tags"
-* Selecione a taxonomia como "post_tag" e salve
+* Seguir as mesmas etapas do tópico **List Custom Taxonomy (para Fontes)**
+* No campo **Taxonomia**, selecione o valor **post_tag** e salve as alterações
 
 ![Listen Custom Tags](http://wiki.bireme.org/en/img_auth.php/9/90/Listencustomtag.PNG)
 
-### Nivel 2 (Widgets que aparecerão em segundo nível)
+### Nivel 2 (Widgets exibidos em segundo nível)
 
-Nesse caso foi replicado os mesmos widgets que apareceram na coluna 2
+Nesse caso, foram replicados os mesmos widgets que serão exibidos na **Coluna 2**
 
-Veja as configurações dos widgets da coluna 2
+* Veja as configurações dos widgets no tópico **Coluna 2**
 
-# Como publicar uma noticia ou clipping
+# Como publicar uma Noticia/Clipping de Notícia
 ## Notícias
-* No menu lateral, selecione "Notícias"-->"Adicionar Notícias"
+* No menu lateral, selecione `Notícias > Adicionar Notícias`
 
-![Adicionar noticias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
+![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
-* Preencha o campo "Título" da Notícia
+* Preencha o campo **Título** da notícia
 * Selecione se é uma "Noticia Original"  ou um "Clip de Noticias"
 * Abaixo dessa opção, preencha com a noticia que você quer publicar 
 * Preencha o campo de "Excerpt" que é um resumo ou uma descrição da noticias
