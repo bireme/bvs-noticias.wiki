@@ -1,4 +1,4 @@
-# Instalação dos Plugins Notícias da BVS para Wordpress
+# Instalação do Plugin Notícias da BVS para Wordpress
 
 * Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
 
