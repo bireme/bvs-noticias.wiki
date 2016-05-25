@@ -179,8 +179,9 @@ Você pode replicar os mesmos widgets exibidos na **Coluna 2**
 
 * Veja as configurações dos widgets no tópico **Coluna 2**
 
-# Como publicar uma Noticia/Clipping de Notícia
-## Notícias
+# Como publicar uma Noticia Original ou um Clipping de Notícia
+## Notícia original
+
 * No menu lateral, selecione `Notícias > Adicionar Notícias`
 
 ![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
