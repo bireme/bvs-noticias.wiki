@@ -99,10 +99,11 @@ No menu lateral, selecione **Meta Slider**
 * Crie a sua apresentação clicando no icone "+"
 * Suba as imagens ou indique alguma que já exista na sua Biblioteca de Mídia e adicione na apresentação.  Preencha com os campos básicos
 * Para que as apresentações ocupem toda a largura da página, em **Flex Slider**, indique a largura de **1000px** e altura de **320px**. Caso sua imagem original não ocupe a tela inteira e você queira deixar centralizada, realize os ajustes necessários em **Opções Avançadas**
+**Recomendar a resolução ou tamanho da imagem para meta slider full **
 
 ![Plugin Meta Slider](http://wiki.bireme.org/en/img_auth.php/e/eb/Plugin-metaslider.PNG)
 
-Após essas configurações iniciais, siga as instruções abaixo:
+Após essas configurações iniciais, para publicar o meta slider na interface pública, siga as instruções abaixo:
 * Para que o widget **Meta Slider** seja exibido em seu site, vá para o menu lateral e navegue em `Aparência > Widgets`, selecione o widget **Meta Slider**, posicione o mesmo em **Área Auxiliar no Topo** e clique **Adicionar Widget**.
 * Para configurar o widget, vá para **Área Auxiliar no Topo**,clique em **Meta Slider** e selecione a apresentação desejada
 
@@ -118,7 +119,7 @@ Após essas configurações iniciais, siga as instruções abaixo:
 ***
 #### Ultimate Posts Widget
 
-Para que o widget **Ultimate Posts** seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
+Para a publicação das notícias em seu site utilize  o widget **Ultimate Posts**. Vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
 * Na Aba **Geral**, preencha o campo **Título**
 * Na Aba **Display**, no campo de **Template**, selecione **Custom** e, em **Custom Template Name**, preencha com **new-clipping**
 * Na Aba **Filter**, no campo **Post Types**, selecione **news** e salve as alterações
@@ -138,11 +139,9 @@ Para que o widget **Archives Calendar** seja exibido em seu site, no menu latera
 
 #### Tweets
 * '''Avaliar um plugin para substituir o widget de texto usado atualmente'''
+Instalar o plugin 
 
-* Ou adicione um widget de texto com o seguinte código
-
-`<a class="twitter-timeline" href="https://twitter.com/[twittername]" data-widget-id="648965008852938752">Tweets by @twittername</a>
-<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>`
+https://wordpress.org/plugins/twitter-tweets/
 
 #### Últimos Comentários
 
