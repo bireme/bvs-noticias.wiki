@@ -187,8 +187,8 @@ Você pode replicar os mesmos widgets exibidos na **Coluna 2**
 ![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
 
 * Preencha o campo **Título**
-* Selecione se é uma **Notícia Original** ou um **Clipping de Notícias**
-* Abaixo dessa opção, preencha com a notícia que você deseja publicar 
+* Selecione a opção **Notícia Original** 
+* Abaixo dessa opção, preencha o campo de texto com o conteúdo da notícia que você deseja publicar 
 * Preencha o campo **Resumo**, caso queira descrever um resumo da notícia
 * Selecione ou adicione na caixa **Categorias** termos relativos ao assunto ou característica da notícia
 * Na caixa **Tags**, preencha com os palavras-chave da notícia que você está publicando separadas por vírgulas
@@ -200,13 +200,13 @@ Você pode replicar os mesmos widgets exibidos na **Coluna 2**
 ## Clipping de Notícias
 
 * Para o **Clipping de Notícias**, é importante que antes você cadastre as fontes das notícias. 
-** No menu lateral, navegue em `Noticias > Fontes`, preencha os campos **Nome** e **Slug** e, por fim, clique em **Adicione Nova Fonte**
+** No menu lateral, navegue em `Noticias > Fontes`, preencha o campo **Nome** e clique em **Adicione Nova Fonte**
 
 ![Formulário de Fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 
 * Após isso, no menu lateral, selecione `Notícias > Adicionar Notícias`
 * Preencha o campo **Título**
-* Selecione se é uma **Noticia Original** ou um **Clipping de Notícias**
+* Selecione a opção **Clipping de Notícias**
 * Selecione a **Fonte da Notícia**
 * Preencha o campo **URL da Fonte**
 * Preencha o campo **Autor**
