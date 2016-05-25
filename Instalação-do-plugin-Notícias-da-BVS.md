@@ -146,6 +146,17 @@
 
   **SVN:** http://plugins.svn.wordpress.org/ml-slider/trunk/
 
+### twitter-tweets
+
+* https://wordpress.org/plugins/twitter-tweets/
+
+ _Twitter tweets plugin is a twitter widget plugin display twitter accounts latest tweets on your WordPress blog_
+
+* Onde baixar: 
+
+  **ZIP:** https://downloads.wordpress.org/plugin/twitter-tweets.1.5.5.zip
+
+  **SVN:** http://plugins.svn.wordpress.org/twitter-tweets/trunk/
 
 ### WP-PageNavi
 
