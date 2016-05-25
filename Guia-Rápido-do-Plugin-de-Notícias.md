@@ -1,3 +1,5 @@
+# Para que serve o plugin BVS Notícias
+O plugin BVS notícias foi desenvolvido para...
 # Como ajustar o site para utilização do Plugin BVS Notícias
 
 Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
