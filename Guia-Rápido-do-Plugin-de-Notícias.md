@@ -175,7 +175,7 @@ Para que o widget **List Custom Taxonomy** seja exibido em seu site, vá para o 
 
 ### Nivel 2 (Widgets exibidos em segundo nível)
 
-Nesse caso, foram replicados os mesmos widgets exibidos na **Coluna 2**
+Você pode replicar os mesmos widgets exibidos na **Coluna 2**
 
 * Veja as configurações dos widgets no tópico **Coluna 2**
 
