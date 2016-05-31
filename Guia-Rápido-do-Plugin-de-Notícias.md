@@ -147,7 +147,18 @@ Para que o widget **Twitter Tweets** seja exibido em seu site, vá para o menu l
 
 ![Twitter-Tweets](http://wiki.bireme.org/pt/img_auth.php/a/ad/Twitter_twetts.PNG)
 
+Como encontrar o ID do Twitter Widget
 
+* Acesse a conta de Twitter que você quer publicar
+* Acesse o seu perfil
+* `Vá para configurações > Widgets > Criar Novo > Criar widget `
+* Pegue o número do ID  na caixa de incorporar. 
+
+'<a class="twitter-timeline"  href="https://twitter.com/ComunidadRedDes" data-widget-id="8938495w9954-">'     
+
+* Utilize esse ID para a configuração do Widget
+
+     
 
 #### Últimos Comentários
 
