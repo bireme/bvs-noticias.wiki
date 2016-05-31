@@ -144,9 +144,15 @@ Instalar o plugin
 
 https://wordpress.org/plugins/twitter-tweets/
 
+Para que o widget **Twitter Tweets** seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **twitter Tweets**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
+* Preencha o campo **Título**, **Twitter Username** e **Twitter Widget ID (campo obrigatório, será explicado mais abaixo como encontrar esse id)** e salve as alterações
+
+
+
+
 #### Últimos Comentários
 
-Para que o widget **Comentários** seja exibido em seu site, vá parta o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Comentários**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
+Para que o widget **Comentários** seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Comentários**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
 * Preencha o campo **Título**, defina o número de comentários que irão ser exibidos e salve as alterações
 
 ![Widget Últimos Comentários] (http://wiki.bireme.org/en/img_auth.php/1/11/Widget_Comentarios.PNG)
