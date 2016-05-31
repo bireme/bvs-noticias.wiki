@@ -154,7 +154,9 @@ Como encontrar o ID do Twitter Widget
 * `Vá para configurações > Widgets > Criar Novo > Criar widget `
 * Pegue o número do ID  na caixa de incorporar. 
 
-<a class="twitter-timeline"  href="https://twitter.com/ComunidadRedDes" data-widget-id="8938495w9954-">'     
+http://wiki.bireme.org/pt/img_auth.php/d/d8/Tweets-incorporar.PNG
+
+![Twitter-incorporar](http://wiki.bireme.org/pt/img_auth.php/d/d8/Tweets-incorporar.PNG)
 
 * Utilize esse ID para a configuração do Widget
 
