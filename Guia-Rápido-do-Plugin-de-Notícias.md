@@ -44,7 +44,7 @@ Você ainda pode definir as cores das colunas na aba de **Cores**
 
 ## Configurar Logo e Banner
 
-* Para adicionar logo recomenda-se a utilizar  o opções do tema 
+* Para adicionar logo e o banner recomenda-se a utilizar o recurso de opções do tema 
 
 ![opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
 
@@ -52,30 +52,11 @@ Você ainda pode definir as cores das colunas na aba de **Cores**
 
 ![opções do tema](http://wiki.bireme.org/en/img_auth.php/7/76/Op%C3%A7%C3%B5es_do_tema-_cabecalho.PNG)
 
+* Clicando na caixa de texto do logo ou banner da URL da Imagem, automaticamente chamarão os recursos do wordpress onde você poderá adicionar as imagens, diretamento do seu computador, de uma url ou da biblioteca da Midia
 
-* Subir a imagem no menu **Midia**
+![opções do tema](http://wiki.bireme.org/en/img_auth.php/7/72/Logo-banner.PNG)
 
-![Biblioteca de mídia](http://wiki.bireme.org/en/img_auth.php/b/ba/Midia.png)
-
-* Depois vá para o menu lateral, navegue em `Aparência > Widgets`
-
-![](http://wiki.bireme.org/pt/img_auth.php/6/63/Widgets.PNG)
-
-* Adicione um widget de texto na área **Logo e Banner** e crie um código HTML
-
-![](http://wiki.bireme.org/pt/img_auth.php/3/3d/Widgetdetexto.PNG)
-
- Exemplo de código HTML para colocar no widget de texto: 
-
-  `<div class="logo"><img src="/wp-content/uploads/2015/09/logo-bvs-pt.png" alt="Logo BVS" /></div`
-
-  `<div class="banner"><img src="/wp-content/uploads/sites/3/2016/05/Startup_banner.jpg" alt="banner BVS" /></div`
-
-![Widget de texto](http://wiki.bireme.org/pt/img_auth.php/7/72/Logo-banner.PNG)
-
-*** Pendência: Desenvolver uma classe CSS padrão para e exibição do logo ou banner e exemplo do modelo do código HTML ***
-
-* Ou utilizar um plugin específico
+Observação: O recurso de alinhamento da imagem não será aplicado porque será observado a CSS do tema.
 
 ## Como ajustar os widgets na aparência da página [Recomendações]
 *** 
