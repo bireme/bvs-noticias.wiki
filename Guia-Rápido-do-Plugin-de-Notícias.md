@@ -183,6 +183,9 @@ O Nível 2 tem como função configurar os widgets que aparecerão no segundo n�
 
 No caso do nível 2 não for configurado com widgets o conteúdo das noticias/clipping ocupará toda a página
 
+![Nivel 2](http://wiki.bireme.org/en/img_auth.php/f/fb/Segundo-nivel.PNG)
+
+
 **Observação** : É importante planejar esse segundo nível junto com o tamanho do logo e do banner para que a coluna 2 não "quebre" ao popular essa coluna
 
 * Veja as configurações dos widgets no tópico **Coluna 2**
