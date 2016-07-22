@@ -46,12 +46,11 @@ Você ainda pode definir as cores das colunas na aba de **Cores**
 
 * Para adicionar logo recomenda-se a utilizar  o opções do tema 
 
-![http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
+![opções do tema](http://wiki.bireme.org/en/img_auth.php/4/46/Op%C3%A7%C3%B5es_do_tema.PNG)
 
 * Vá para aba de _cabeçalho_
 
-http://wiki.bireme.org/en/img_auth.php/7/76/Op%C3%A7%C3%B5es_do_tema-_cabecalho.PNG
-
+![opções do tema](http://wiki.bireme.org/en/img_auth.php/7/76/Op%C3%A7%C3%B5es_do_tema-_cabecalho.PNG)
 
 
 * Subir a imagem no menu **Midia**
