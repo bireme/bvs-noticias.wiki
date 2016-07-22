@@ -179,7 +179,11 @@ Para que o widget **List Custom Taxonomy** seja exibido em seu site, vá para o 
 
 ### Nivel 2 (Widgets exibidos em segundo nível)
 
-Você pode replicar os mesmos widgets exibidos na **Coluna 2**
+O Nível 2 tem como função configurar os widgets que aparecerão no segundo nível das páginas públicas.  Você pode replicar os mesmos widgets exibidos na **Coluna 2**
+
+No caso do nível 2 não for configurado com widgets o conteúdo das noticias/clipping ocupará toda a página
+
+**Observação** : É importante planejar esse segundo nível junto com o tamanho do logo e do banner para que a coluna 2 não "quebre" ao popular essa coluna
 
 * Veja as configurações dos widgets no tópico **Coluna 2**
 
