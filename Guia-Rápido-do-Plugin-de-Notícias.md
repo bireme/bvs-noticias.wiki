@@ -52,7 +52,7 @@ Você ainda pode definir as cores das colunas na aba de **Cores**
 
 ![opções do tema](http://wiki.bireme.org/en/img_auth.php/7/76/Op%C3%A7%C3%B5es_do_tema-_cabecalho.PNG)
 
-* Clicando na caixa de texto do logo ou banner da URL da imagem, serão chamados os recursos do wordpress onde você poderá adicionar as imagens, diretamento do seu computador, de uma url ou da biblioteca da Midia
+* Clicando na caixa de texto do logo ou banner da URL da imagem, serão chamados os recursos do wordpress onde você poderá adicionar as imagens, diretamente do seu computador, de uma url ou da biblioteca da Midia
 
 ![opções do tema](http://wiki.bireme.org/en/img_auth.php/7/72/Logo-banner.PNG)
 
