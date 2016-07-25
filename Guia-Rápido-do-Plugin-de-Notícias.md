@@ -112,7 +112,7 @@ Após essas configurações iniciais, para publicar o meta slider na interface p
 Para a publicação das notícias em seu site utilize  o widget **Ultimate Posts**. Vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Ultimate Posts**, posicione o mesmo em **Coluna 1** e clique em **Adicionar Widget**
 * Na Aba **Geral**, preencha o campo **Título**
 * Na Aba **Display**, no campo de **Template**, selecione **Custom** e, em **Custom Template Name**, preencha com **new-clipping**
-* Na Aba **Filter**, no campo **Post Types**, selecione **news** e/ou **Clipping** e salve as alterações
+* Na Aba **Filter**, no campo **Post Types**, selecione **news** e/ou **clipping** e salve as alterações
 
 ![Widget Ultimate Posts](http://wiki.bireme.org/en/img_auth.php/2/2c/Ultimateposts.PNG)
 
