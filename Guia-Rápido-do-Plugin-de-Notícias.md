@@ -202,7 +202,7 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 * Na caixa **Tags**, preencha com os palavras-chave da notícia que você está publicando separadas por vírgulas
 * Se quiser publicar, clique em **Publicar** ou, se for o caso, salve como **Rascunho**
 
-![Formulário de Notícias](http://wiki.bireme.org/en/img_auth.php/0/07/Publicarnoticias.PNG)
+![Formulário de Notícias](http://wiki.bireme.org/en/img_auth.php/2/27/Novanoticia.PNG)
 
 ----
 ## Clipping de Notícias
