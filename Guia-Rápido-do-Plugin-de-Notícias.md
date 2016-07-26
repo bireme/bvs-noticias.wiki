@@ -208,7 +208,7 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 ## Clipping de Notícias
 
 * Para o **Clipping de Notícias**, é importante que antes você cadastre as fontes das notícias. 
-** No menu lateral, navegue em `Noticias > Fontes`, preencha o campo **Nome** e clique em **Adicione Nova Fonte**
+** No menu lateral, navegue em `Noticias > Fontes`, preencha o campo **Nome** e clique em `Adicione Nova Fonte`
 
 ![Formulário de Fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 
