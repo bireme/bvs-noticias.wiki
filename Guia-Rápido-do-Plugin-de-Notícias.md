@@ -196,7 +196,6 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 ![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/1/11/Noticias-new.PNG)
 
 * Preencha o campo **Título**
-* Selecione a opção **Notícia Original** 
 * Abaixo dessa opção, preencha o campo de texto com o conteúdo da notícia que você deseja publicar 
 * Preencha o campo **Resumo**, caso queira descrever um resumo da notícia
 * Selecione ou adicione na caixa **Categorias** termos relativos ao assunto ou característica da notícia
