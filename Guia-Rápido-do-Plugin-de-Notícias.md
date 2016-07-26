@@ -145,8 +145,6 @@ Como encontrar o ID do Twitter Widget
 
 * Utilize esse ID para a configuração do Widget
 
-     
-
 #### Últimos Comentários
 
 Para que o widget **Comentários** seja exibido em seu site, vá para o menu lateral e navegue em  `Aparência > Widgets`, selecione o widget **Comentários**, posicione o mesmo em **Coluna 2** e clique em **Adicionar Widget**
@@ -195,7 +193,7 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 
 * No menu lateral, selecione `Notícias > Adicionar Notícias`
 
-![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/b/be/Addnoticias.PNG)
+![Adicionar Notícias](http://wiki.bireme.org/en/img_auth.php/1/11/Noticias-new.PNG)
 
 * Preencha o campo **Título**
 * Selecione a opção **Notícia Original** 
