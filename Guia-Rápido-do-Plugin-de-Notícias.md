@@ -212,10 +212,9 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 
 ![Formulário de Fontes](http://wiki.bireme.org/en/img_auth.php/8/8b/Formulariofontes.PNG)
 
-* Após isso, no menu lateral, selecione `Notícias > Adicionar Notícias`
+* Após isso, no menu lateral, selecione `clipping > Adicionar Clipping`
+![Formulário de Fontes](http://wiki.bireme.org/en/img_auth.php/f/f2/Novoclipping.PNG)
 * Preencha o campo **Título**
-* Selecione a opção **Clipping de Notícias**
-* Selecione a **Fonte da Notícia**
 * Preencha o campo **URL da Fonte**
 * Preencha o campo **Autor**
 * Preencha o campo **Data de Publicação**
@@ -223,9 +222,9 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 * Preencha o campo **Resumo**, caso queira descrever um resumo da notícia
 * Selecione ou adicione na caixa **Categorias** termos relativos ao assunto ou característica da notícia
 * Na caixa **Tags**, preencha com os palavras-chave da notícia que você está publicando separadas por vírgulas
+* Selecione a **Fonte da Notícia**
 * Se quiser publicar, clique em **Publicar** ou, se for o caso, salve como **Rascunho**
 
-![Formulário do Clipping](http://wiki.bireme.org/en/img_auth.php/0/09/Formclipping.png)
-
+![Formulário do Clipping](http://wiki.bireme.org/en/img_auth.php/8/85/Adicionar-novo-clipping.PNG)
 
 *** 
