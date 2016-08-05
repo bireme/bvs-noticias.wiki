@@ -20,7 +20,6 @@ Você pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 * Depois, no site onde serão publicadas as notícias, ative o tema. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS News**
 
-**MORI SÓ DÁ PARA ATIVAR O TEMA SE O PLUGIN FOR ATIVADO NA REDE. AO SER ATIVADO NA REDE AS OPÇÕES (NOTÍCIAS E CLIPPING) APARECEM NO SITE PRINCIPAL E NÃO SÓ NO SUBPORTAL???**
 
 ***
 
