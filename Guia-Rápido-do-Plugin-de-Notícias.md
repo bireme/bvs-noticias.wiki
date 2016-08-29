@@ -11,7 +11,13 @@ Você pode utilizar o plugin de noticias no site principal ou em um subsite.
 
 ***
 
-## Habilitar o tema BVS News
+## Habilitar o plugin BVS Notícias no painel da Rede
+* No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Noticias**)
+
+' My sites > Network Admin > plugins > '
+
+
+## Habilitar o tema BVS News no painel da rede
 * No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **BVS News**)
 
 ' My sites > Network Admin > Themes > BVS News'
