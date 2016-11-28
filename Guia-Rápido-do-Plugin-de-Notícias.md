@@ -47,7 +47,6 @@ No menu lateral, navegue em `Aparência > Opções do Tema` e acesse a aba **Dis
 
 Você ainda pode definir as cores das colunas na aba de **Cores**
 
-** Opção não está funcionando [Chamado OCOMON 3834] **
 
 ## Configurar Logo e Banner
 
