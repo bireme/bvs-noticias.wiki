@@ -96,6 +96,7 @@
   **SVN:** http://plugins.svn.wordpress.org/archives-calendar-widget/trunk/
 
 * Sintaxe:
+
   _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
 
 ### Cite
@@ -112,7 +113,8 @@
 
 * Sintaxe:
 
-_sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultimate-posts-widget_
+  _sudo svn co http://plugins.svn.wordpress.org/cite/trunk cite_
+
 ### Contextual Related Posts
 
 * https://wordpress.org/plugins/contextual-related-posts/
@@ -125,6 +127,9 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
 
   **SVN:** http://plugins.svn.wordpress.org/contextual-related-posts/trunk/
 
+* Sintaxe:
+
+  _sudo svn co http://plugins.svn.wordpress.org/contextual-related-posts/trunk contextual-related-posts_
 
 ### Better Font Awesome
 
@@ -138,6 +143,10 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
 
   **SVN:** http://plugins.svn.wordpress.org/better-font-awesome/trunk/
 
+* Sintaxe:
+
+  _sudo svn co http://plugins.svn.wordpress.org/better-font-awesome/trunk better-font-awesome_
+
 ### List Custom Taxonomy Widget
 
 * https://br.wordpress.org/plugins/list-custom-taxonomy-widget/
@@ -148,7 +157,11 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
 
   **ZIP:** https://downloads.wordpress.org/plugin/list-custom-taxonomy-widget.4.1.zip
 
-  **SVN:** http://plugins.svn.wordpress.org/ist-custom-taxonomy-widget/trunk/
+  **SVN:** http://plugins.svn.wordpress.org/list-custom-taxonomy-widget/trunk/
+
+* Sintaxe:
+
+  _sudo svn co http://plugins.svn.wordpress.org/list-custom-taxonomy-widget/trunk list-custom-taxonomy-widget_
 
 ### Meta Slider
 
@@ -162,6 +175,10 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
 
   **SVN:** http://plugins.svn.wordpress.org/ml-slider/trunk/
 
+* Sintaxe:
+
+  _sudo svn co http://plugins.svn.wordpress.org/ml-slider/trunk ml-slider_
+
 ### twitter-tweets
 
 * https://wordpress.org/plugins/twitter-tweets/
@@ -174,6 +191,10 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
 
   **SVN:** http://plugins.svn.wordpress.org/twitter-tweets/trunk/
 
+* Sintaxe:
+
+  _sudo svn co http://plugins.svn.wordpress.org/twitter-tweets/trunk twitter-tweets_
+
 ### WP-PageNavi
 
 * https://br.wordpress.org/plugins/wp-pagenavi/
@@ -185,4 +206,7 @@ _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultima
   **ZIP:** https://downloads.wordpress.org/plugin/wp-pagenavi.2.90.zip
 
   **SVN:** http://plugins.svn.wordpress.org/wp-pagenavi/trunk/
+
+* Sintaxe: 
+   _sudo svn co http://plugins.svn.wordpress.org/wp-pagenavi/trunk wp-pagenavi_
 
