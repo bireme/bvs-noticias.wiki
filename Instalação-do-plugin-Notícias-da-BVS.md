@@ -60,6 +60,11 @@
 
   **GIT:** https://github.com/bireme/bvs-noticias.git
 
+* Sintaxe:
+
+   _git clone git://github.com/bireme/bvs-noticias.git bvs-noticias_
+
+
 ### Ultimate Posts Widget
 
 * https://br.wordpress.org/plugins/ultimate-posts-widget/
