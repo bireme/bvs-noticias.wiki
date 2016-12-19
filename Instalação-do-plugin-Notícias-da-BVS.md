@@ -77,6 +77,11 @@
 
   **SVN:** http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk/
 
+
+* Sintaxe: 
+
+  _sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultimate-posts-widget_
+
 ## Plugins Recomendados
 
 ### Archives Calendar Widget
@@ -90,6 +95,9 @@
 
   **SVN:** http://plugins.svn.wordpress.org/archives-calendar-widget/trunk/
 
+* Sintaxe:
+  _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
+
 ### Cite
 
 * https://wordpress.org/plugins/cite/
@@ -102,6 +110,9 @@
 
   **SVN:** http://plugins.svn.wordpress.org/cite/trunk/
 
+* Sintaxe:
+
+_sudo svn co http://plugins.svn.wordpress.org/ultimate-posts-widget/trunk ultimate-posts-widget_
 ### Contextual Related Posts
 
 * https://wordpress.org/plugins/contextual-related-posts/
