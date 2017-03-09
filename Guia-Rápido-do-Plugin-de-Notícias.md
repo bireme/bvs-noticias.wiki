@@ -234,3 +234,10 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 ![Formulário do Clipping](http://wiki.bireme.org/en/img_auth.php/8/85/Adicionar-novo-clipping.PNG)
 
 *** 
+# Como consumir o serviço de RSS do Plugin de Noticias
+
+Para as noticias:
+Indicar o tipo de post: http://seudominio/noticias/feed/**?post_type=news**
+
+
+
