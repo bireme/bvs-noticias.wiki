@@ -236,8 +236,12 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 *** 
 # Como consumir o serviço de RSS do Plugin de Noticias
 
-Para as noticias:
-Indicar o tipo de post: http://seudominio/noticias/feed/**?post_type=news**
+Indicar o tipo de post:
 
+Noticias: 
+http://seudominio/noticias/feed/**?post_type=news**
+
+Clipping:
+http://seudominio/noticias/feed/**?post_type=clipping**
 
 
