@@ -247,3 +247,6 @@ Clipping:
 http://seudominio/noticias/feed/**?post_type=clipping**
 
 
+Clipping + Noticias
+
+http://seudominio/noticias/feed/?post_type[]=news&post_type[]=clipping
