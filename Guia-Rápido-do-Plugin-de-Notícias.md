@@ -239,9 +239,11 @@ No caso do nível 2 não for configurado com widgets o conteúdo das noticias/cl
 Indicar o tipo de post:
 
 Noticias: 
+
 http://seudominio/noticias/feed/**?post_type=news**
 
 Clipping:
+
 http://seudominio/noticias/feed/**?post_type=clipping**
 
 
